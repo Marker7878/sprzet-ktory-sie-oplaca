@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "title": "Sprzęt który się opłaca",
+    "description": "Ranking, porównanie i opinie o użytecznym sprzęcie dla domu w UK. Testujemy i polecamy tylko to, co naprawdę się opłaca."
+  },
+  "header": {
+    "siteName": "Sprzęt który się opłaca",
+    "language": "Wybór języka"
+  },
+  "footer": {
+    "about": "Sprzęt który się opłaca",
+    "affiliate": "Niektóre linki są linkami afiliacyjnymi: jeśli kupisz przez nie produkt, możemy dostać prowizję, a Ty nie zapłacisz więcej. Ceny są orientacyjne i podane w funtach (£).",
+    "rights": "Sprzęt który się opłaca"
+  },
+  "home": {
+    "title": "Sprzęt, który się opłaca",
+    "subtitle": "Testujemy i polecamy tylko sprzęt, który naprawdę się opłaca. Ranking, porównanie i opinie użytkowników mieszkających w UK.",
+    "searchLabel": "Szukaj produktu",
+    "searchPlaceholder": "Szukaj po nazwie produktu…",
+    "sortLabel": "Sortuj:",
+    "sortBest": "Od najlepszego",
+    "sortCheapest": "Od najtańszego",
+    "sortPriciest": "Od najdroższego",
+    "categoriesLabel": "Kategorie",
+    "allCategories": "Wszystkie",
+    "noResults": "Nie znaleziono produktów. Zmień wyszukiwanie lub kategorię."
+  },
+  "categories": {
+    "kitchen": {
+      "name": "Kuchnia",
+      "description": "Urządzenia, które skracają gotowanie i obniżają rachunki za prąd."
+    },
+    "tools": {
+      "name": "Narzędzia",
+      "description": "Elektronarzędzia do montażu, napraw i remontów w domu."
+    },
+    "home": {
+      "name": "Dom",
+      "description": "Duży sprzęt domowy, który służy latami."
+    },
+    "cleaning": {
+      "name": "Sprzątanie",
+      "description": "Odkurzacze i roboty, które oszczędzają czas i wysiłek."
+    }
+  },
+  "card": {
+    "editorial": "Ocena redakcji",
+    "users": "Opinie",
+    "noReviews": "Brak opinii",
+    "checkPrice": "Sprawdź cenę",
+    "seeReviews": "Zobacz opinie",
+    "addReview": "Dodaj opinię",
+    "shop": "Sklep",
+    "count": "{count, plural, one {# opinia} few {# opinie} many {# opinii} other {# opinii}}"
+  },
+  "productPage": {
+    "back": "Wróć do rankingu",
+    "description": "Opis",
+    "pros": "Plusy",
+    "cons": "Minusy",
+    "specs": "Specyfikacja",
+    "priceNote": "Cena orientacyjna, sprawdź aktualną w sklepie.",
+    "rankScore": "Wynik rankingu"
+  },
+  "reviews": {
+    "title": "Opinie użytkowników",
+    "count": "{count, plural, one {# opinia} few {# opinie} many {# opinii} other {# opinii}}",
+    "none": "Brak opinii. Dodaj pierwszą!",
+    "originalLanguage": "Opinie wyświetlamy w języku, w którym zostały napisane.",
+    "add": "Dodaj opinię",
+    "name": "Imię",
+    "rating": "Ocena",
+    "text": "Twoja opinia",
+    "moderationHint": "Opinie są automatycznie sprawdzane: bez wulgaryzmów, obelg, linków i spamu.",
+    "submit": "Wyślij opinię",
+    "sending": "Wysyłanie…",
+    "thanks": "Dziękujemy! Twoja opinia została dodana.",
+    "moderationRejected": "Opinia nie przeszła moderacji. Usuń wulgaryzmy, linki lub bełkot i spróbuj ponownie.",
+    "invalid": "Sprawdź formularz: imię, ocena 1-5 i opinia (min. 10 znaków).",
+    "error": "Nie udało się zapisać opinii. Spróbuj ponownie później."
+  },
+  "specLabels": {
+    "capacity": "Pojemność",
+    "power": "Moc",
+    "temperature": "Temperatura",
+    "voltage": "Napięcie",
+    "torque": "Moment obrotowy",
+    "battery": "Akumulatory",
+    "runtime": "Czas pracy",
+    "suction": "Moc ssania",
+    "weight": "Waga",
+    "spin": "Prędkość wirowania",
+    "energyClass": "Klasa energetyczna",
+    "pressure": "Ciśnienie",
+    "tank": "Zbiornik na wodę",
+    "noise": "Poziom hałasu"
+  },
+  "product": {
+    "air-fryer": {
+      "name": "Air fryer 5,5 L",
+      "description": "Pojemna frytkownica na gorące powietrze, która zastępuje piekarnik przy codziennym gotowaniu i zużywa mniej prądu.",
+      "pros": {
+        "1": "Zużywa wyraźnie mniej energii niż piekarnik",
+        "2": "Szybko się nagrzewa i równomiernie smaży",
+        "3": "Kosz można myć w zmywarce"
+      },
+      "cons": {
+        "1": "Zajmuje sporo miejsca na blacie",
+        "2": "Wentylator jest głośniejszy przy wysokiej temperaturze"
+      }
+    },
+    "cordless-drill": {
+      "name": "Wiertarko-wkrętarka 18V",
+      "description": "Uniwersalna wiertarko-wkrętarka akumulatorowa do montażu mebli i remontów w domu.",
+      "pros": {
+        "1": "Dwa akumulatory w zestawie",
+        "2": "Dobry stosunek mocy do ceny",
+        "3": "Wygodna, dobrze wyważona obudowa"
+      },
+      "cons": {
+        "1": "Ładowarka działa dość wolno",
+        "2": "Uchwyt wiertarski jest plastikowy"
+      }
+    },
+    "cordless-vacuum": {
+      "name": "Odkurzacz bezprzewodowy",
+      "description": "Lekki odkurzacz pionowy z mocnym ssaniem, który zastępuje tradycyjny model w mieszkaniu i w samochodzie.",
+      "pros": {
+        "1": "Do 60 minut pracy na jednym ładowaniu",
+        "2": "Lekki i łatwy w manewrowaniu",
+        "3": "Świetnie zbiera sierść zwierząt"
+      },
+      "cons": {
+        "1": "Mały pojemnik na kurz",
+        "2": "Nowy akumulator jest drogi"
+      }
+    },
+    "washing-machine": {
+      "name": "Pralka 8 kg",
+      "description": "Pralka ładowana od frontu z dużym bębnem, wysoką klasą energetyczną i cichą pracą.",
+      "pros": {
+        "1": "Niskie zużycie prądu i wody",
+        "2": "Cicha podczas wirowania",
+        "3": "Szybki program 30 minut"
+      },
+      "cons": {
+        "1": "Dostawa i instalacja są płatne",
+        "2": "Krótki przewód zasilający"
+      }
+    },
+    "espresso-machine": {
+      "name": "Ekspres ciśnieniowy",
+      "description": "Ekspres z 15 barami i spieniaczem mleka dla fanów prawdziwej kawy w domu.",
+      "pros": {
+        "1": "Szybko się nagrzewa",
+        "2": "Gęsta, trwała pianka z mleka",
+        "3": "Duży zbiornik na wodę"
+      },
+      "cons": {
+        "1": "Wymaga regularnego odkamieniania",
+        "2": "Trzeba się nauczyć mielenia i ubijania kawy"
+      }
+    },
+    "robot-vacuum": {
+      "name": "Robot sprzątający",
+      "description": "Robot z mapowaniem pomieszczeń i mopowaniem, który dba o podłogi bez Twojego udziału.",
+      "pros": {
+        "1": "Inteligentne mapowanie i strefy zakazane",
+        "2": "Sterowanie przez aplikację",
+        "3": "Odkurza i mopuje jednocześnie"
+      },
+      "cons": {
+        "1": "Gubi się na ciemnych dywanach",
+        "2": "Pojemnik trzeba często opróżniać"
+      }
+    }
+  }
+}

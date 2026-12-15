@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "title": "Gear worth buying",
+    "description": "Rankings, comparisons and user reviews of useful home equipment for people living in the UK. We only recommend gear that is really worth the money."
+  },
+  "header": {
+    "siteName": "Gear worth buying",
+    "language": "Language"
+  },
+  "footer": {
+    "about": "Gear worth buying",
+    "affiliate": "Some links are affiliate links: if you buy through them we may earn a commission at no extra cost to you. Prices are approximate and shown in pounds (£).",
+    "rights": "Gear worth buying"
+  },
+  "home": {
+    "title": "Gear that’s worth the money",
+    "subtitle": "We test and recommend only the equipment that is really worth buying. Rankings, comparisons and reviews from people living in the UK.",
+    "searchLabel": "Search for a product",
+    "searchPlaceholder": "Search by product name…",
+    "sortLabel": "Sort:",
+    "sortBest": "Best first",
+    "sortCheapest": "Cheapest first",
+    "sortPriciest": "Most expensive first",
+    "categoriesLabel": "Categories",
+    "allCategories": "All",
+    "noResults": "No products found. Change your search or category."
+  },
+  "categories": {
+    "kitchen": {
+      "name": "Kitchen",
+      "description": "Appliances that cut cooking time and lower your energy bills."
+    },
+    "tools": {
+      "name": "Tools",
+      "description": "Power tools for assembly, repairs and home improvement."
+    },
+    "home": {
+      "name": "Home",
+      "description": "Large household appliances built to last for years."
+    },
+    "cleaning": {
+      "name": "Cleaning",
+      "description": "Vacuums and robots that save you time and effort."
+    }
+  },
+  "card": {
+    "editorial": "Editorial score",
+    "users": "Reviews",
+    "noReviews": "No reviews",
+    "checkPrice": "Check price",
+    "seeReviews": "See reviews",
+    "addReview": "Add a review",
+    "shop": "Shop",
+    "count": "{count, plural, one {# review} other {# reviews}}"
+  },
+  "productPage": {
+    "back": "Back to ranking",
+    "description": "Description",
+    "pros": "Pros",
+    "cons": "Cons",
+    "specs": "Specifications",
+    "priceNote": "Approximate price, check the current one in the shop.",
+    "rankScore": "Ranking score"
+  },
+  "reviews": {
+    "title": "User reviews",
+    "count": "{count, plural, one {# review} other {# reviews}}",
+    "none": "No reviews yet. Be the first!",
+    "originalLanguage": "Reviews are shown in the language they were written in.",
+    "add": "Add a review",
+    "name": "Name",
+    "rating": "Rating",
+    "text": "Your review",
+    "moderationHint": "Reviews are checked automatically: no profanity, insults, links or spam.",
+    "submit": "Submit review",
+    "sending": "Sending…",
+    "thanks": "Thank you! Your review has been added.",
+    "moderationRejected": "Review did not pass moderation. Remove profanity, links or gibberish and try again.",
+    "invalid": "Check the form: name, rating 1-5 and a review (min. 10 characters).",
+    "error": "Could not save your review. Please try again later."
+  },
+  "specLabels": {
+    "capacity": "Capacity",
+    "power": "Power",
+    "temperature": "Temperature",
+    "voltage": "Voltage",
+    "torque": "Torque",
+    "battery": "Batteries",
+    "runtime": "Runtime",
+    "suction": "Suction power",
+    "weight": "Weight",
+    "spin": "Spin speed",
+    "energyClass": "Energy class",
+    "pressure": "Pressure",
+    "tank": "Water tank",
+    "noise": "Noise level"
+  },
+  "product": {
+    "air-fryer": {
+      "name": "Air Fryer 5.5L",
+      "description": "A roomy hot-air fryer that replaces the oven for everyday cooking and uses less electricity.",
+      "pros": {
+        "1": "Uses noticeably less energy than an oven",
+        "2": "Heats up fast and cooks evenly",
+        "3": "Basket is dishwasher safe"
+      },
+      "cons": {
+        "1": "Takes up a lot of worktop space",
+        "2": "Fan gets loud at high temperatures"
+      }
+    },
+    "cordless-drill": {
+      "name": "18V Cordless Drill Driver",
+      "description": "A versatile cordless drill driver for assembling furniture and home improvement jobs.",
+      "pros": {
+        "1": "Two batteries included",
+        "2": "Great power for the price",
+        "3": "Comfortable, well-balanced body"
+      },
+      "cons": {
+        "1": "Charger is rather slow",
+        "2": "Plastic chuck"
+      }
+    },
+    "cordless-vacuum": {
+      "name": "Cordless Vacuum Cleaner",
+      "description": "A light stick vacuum with strong suction that replaces a traditional model at home and in the car.",
+      "pros": {
+        "1": "Up to 60 minutes per charge",
+        "2": "Light and easy to manoeuvre",
+        "3": "Excellent on pet hair"
+      },
+      "cons": {
+        "1": "Small dust container",
+        "2": "Replacement battery is expensive"
+      }
+    },
+    "washing-machine": {
+      "name": "8kg Washing Machine",
+      "description": "A front-loading washing machine with a large drum, high energy rating and quiet operation.",
+      "pros": {
+        "1": "Low electricity and water use",
+        "2": "Quiet during the spin cycle",
+        "3": "Quick 30-minute programme"
+      },
+      "cons": {
+        "1": "Delivery and installation cost extra",
+        "2": "Short power cable"
+      }
+    },
+    "espresso-machine": {
+      "name": "Espresso Machine",
+      "description": "A 15-bar espresso machine with a milk frother for real coffee at home.",
+      "pros": {
+        "1": "Heats up quickly",
+        "2": "Thick, lasting milk foam",
+        "3": "Large water tank"
+      },
+      "cons": {
+        "1": "Needs regular descaling",
+        "2": "Takes practice to get the grind and tamp right"
+      }
+    },
+    "robot-vacuum": {
+      "name": "Robot Vacuum Cleaner",
+      "description": "A robot with room mapping and mopping that looks after your floors without you.",
+      "pros": {
+        "1": "Smart mapping and no-go zones",
+        "2": "App control",
+        "3": "Vacuums and mops in one pass"
+      },
+      "cons": {
+        "1": "Struggles on dark carpets",
+        "2": "Bin needs emptying often"
+      }
+    }
+  }
+}

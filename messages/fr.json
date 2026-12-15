@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "title": "Du matériel qui vaut le coup",
+    "description": "Classement, comparatif et avis d’utilisateurs sur du matériel utile pour les personnes vivant au Royaume-Uni. Nous ne recommandons que ce qui vaut vraiment son prix."
+  },
+  "header": {
+    "siteName": "Du matériel qui vaut le coup",
+    "language": "Langue"
+  },
+  "footer": {
+    "about": "Du matériel qui vaut le coup",
+    "affiliate": "Certains liens sont des liens d’affiliation : si vous achetez via ces liens, nous pouvons toucher une commission sans frais supplémentaires pour vous. Les prix sont indicatifs et exprimés en livres (£).",
+    "rights": "Du matériel qui vaut le coup"
+  },
+  "home": {
+    "title": "Du matériel qui vaut le coup",
+    "subtitle": "Nous testons et ne recommandons que le matériel qui vaut vraiment son prix. Classement, comparatif et avis de personnes vivant au Royaume-Uni.",
+    "searchLabel": "Rechercher un produit",
+    "searchPlaceholder": "Rechercher par nom de produit…",
+    "sortLabel": "Trier :",
+    "sortBest": "Meilleurs d’abord",
+    "sortCheapest": "Moins chers d’abord",
+    "sortPriciest": "Plus chers d’abord",
+    "categoriesLabel": "Catégories",
+    "allCategories": "Toutes",
+    "noResults": "Aucun produit trouvé. Modifiez la recherche ou la catégorie."
+  },
+  "categories": {
+    "kitchen": {
+      "name": "Cuisine",
+      "description": "Des appareils qui raccourcissent la cuisson et allègent la facture d’énergie."
+    },
+    "tools": {
+      "name": "Outils",
+      "description": "Des outils électriques pour le montage, les réparations et les travaux."
+    },
+    "home": {
+      "name": "Maison",
+      "description": "De gros appareils ménagers conçus pour durer des années."
+    },
+    "cleaning": {
+      "name": "Nettoyage",
+      "description": "Des aspirateurs et robots qui font gagner du temps et de l’énergie."
+    }
+  },
+  "card": {
+    "editorial": "Note de la rédaction",
+    "users": "Avis",
+    "noReviews": "Aucun avis",
+    "checkPrice": "Voir le prix",
+    "seeReviews": "Voir les avis",
+    "addReview": "Ajouter un avis",
+    "shop": "Magasin",
+    "count": "{count, plural, one {# avis} other {# avis}}"
+  },
+  "productPage": {
+    "back": "Retour au classement",
+    "description": "Description",
+    "pros": "Points forts",
+    "cons": "Points faibles",
+    "specs": "Caractéristiques",
+    "priceNote": "Prix indicatif, vérifiez le prix actuel en magasin.",
+    "rankScore": "Score du classement"
+  },
+  "reviews": {
+    "title": "Avis des utilisateurs",
+    "count": "{count, plural, one {# avis} other {# avis}}",
+    "none": "Aucun avis pour le moment. Soyez le premier !",
+    "originalLanguage": "Les avis sont affichés dans la langue dans laquelle ils ont été écrits.",
+    "add": "Ajouter un avis",
+    "name": "Prénom",
+    "rating": "Note",
+    "text": "Votre avis",
+    "moderationHint": "Les avis sont vérifiés automatiquement : pas de grossièretés, d’insultes, de liens ni de spam.",
+    "submit": "Envoyer l’avis",
+    "sending": "Envoi…",
+    "thanks": "Merci ! Votre avis a été ajouté.",
+    "moderationRejected": "L’avis n’a pas passé la modération. Retirez les grossièretés, liens ou textes incohérents et réessayez.",
+    "invalid": "Vérifiez le formulaire : prénom, note de 1 à 5 et avis (10 caractères minimum).",
+    "error": "Impossible d’enregistrer votre avis. Réessayez plus tard."
+  },
+  "specLabels": {
+    "capacity": "Capacité",
+    "power": "Puissance",
+    "temperature": "Température",
+    "voltage": "Tension",
+    "torque": "Couple",
+    "battery": "Batteries",
+    "runtime": "Autonomie",
+    "suction": "Puissance d’aspiration",
+    "weight": "Poids",
+    "spin": "Vitesse d’essorage",
+    "energyClass": "Classe énergétique",
+    "pressure": "Pression",
+    "tank": "Réservoir d’eau",
+    "noise": "Niveau sonore"
+  },
+  "product": {
+    "air-fryer": {
+      "name": "Friteuse à air chaud 5,5 L",
+      "description": "Une friteuse à air chaud spacieuse qui remplace le four au quotidien et consomme moins d’électricité.",
+      "pros": {
+        "1": "Consomme nettement moins d’énergie qu’un four",
+        "2": "Chauffe vite et cuit uniformément",
+        "3": "Panier lavable au lave-vaisselle"
+      },
+      "cons": {
+        "1": "Prend beaucoup de place sur le plan de travail",
+        "2": "Ventilateur bruyant à haute température"
+      }
+    },
+    "cordless-drill": {
+      "name": "Perceuse-visseuse 18 V",
+      "description": "Une perceuse-visseuse sans fil polyvalente pour le montage de meubles et les travaux à la maison.",
+      "pros": {
+        "1": "Deux batteries fournies",
+        "2": "Très bonne puissance pour le prix",
+        "3": "Corps confortable et bien équilibré"
+      },
+      "cons": {
+        "1": "Chargeur assez lent",
+        "2": "Mandrin en plastique"
+      }
+    },
+    "cordless-vacuum": {
+      "name": "Aspirateur sans fil",
+      "description": "Un aspirateur balai léger et puissant qui remplace un modèle classique à la maison et dans la voiture.",
+      "pros": {
+        "1": "Jusqu’à 60 minutes d’autonomie par charge",
+        "2": "Léger et maniable",
+        "3": "Excellent sur les poils d’animaux"
+      },
+      "cons": {
+        "1": "Petit réservoir à poussière",
+        "2": "Batterie de rechange chère"
+      }
+    },
+    "washing-machine": {
+      "name": "Lave-linge 8 kg",
+      "description": "Un lave-linge frontal avec grand tambour, bonne classe énergétique et fonctionnement silencieux.",
+      "pros": {
+        "1": "Faible consommation d’eau et d’électricité",
+        "2": "Silencieux à l’essorage",
+        "3": "Programme rapide de 30 minutes"
+      },
+      "cons": {
+        "1": "Livraison et installation payantes",
+        "2": "Câble d’alimentation court"
+      }
+    },
+    "espresso-machine": {
+      "name": "Machine à expresso",
+      "description": "Une machine à expresso 15 bars avec buse vapeur pour un vrai café à la maison.",
+      "pros": {
+        "1": "Chauffe rapidement",
+        "2": "Mousse de lait dense et tenace",
+        "3": "Grand réservoir d’eau"
+      },
+      "cons": {
+        "1": "Détartrage régulier nécessaire",
+        "2": "Mouture et tassage demandent de la pratique"
+      }
+    },
+    "robot-vacuum": {
+      "name": "Robot aspirateur",
+      "description": "Un robot avec cartographie des pièces et fonction lavage qui entretient vos sols sans vous.",
+      "pros": {
+        "1": "Cartographie intelligente et zones interdites",
+        "2": "Pilotage par application",
+        "3": "Aspire et lave en un seul passage"
+      },
+      "cons": {
+        "1": "Peine sur les tapis foncés",
+        "2": "Bac à vider souvent"
+      }
+    }
+  }
+}

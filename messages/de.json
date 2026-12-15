@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "title": "Geräte, die sich lohnen",
+    "description": "Ranking, Vergleich und Nutzerbewertungen nützlicher Haushaltsgeräte für Menschen im Vereinigten Königreich. Wir empfehlen nur Geräte, die sich wirklich lohnen."
+  },
+  "header": {
+    "siteName": "Geräte, die sich lohnen",
+    "language": "Sprache"
+  },
+  "footer": {
+    "about": "Geräte, die sich lohnen",
+    "affiliate": "Einige Links sind Affiliate-Links: Wenn du darüber kaufst, erhalten wir eventuell eine Provision, für dich entstehen keine Mehrkosten. Preise sind Richtwerte in Pfund (£).",
+    "rights": "Geräte, die sich lohnen"
+  },
+  "home": {
+    "title": "Geräte, die sich lohnen",
+    "subtitle": "Wir testen und empfehlen nur Geräte, die sich wirklich lohnen. Ranking, Vergleich und Bewertungen von Menschen im Vereinigten Königreich.",
+    "searchLabel": "Produkt suchen",
+    "searchPlaceholder": "Nach Produktnamen suchen…",
+    "sortLabel": "Sortieren:",
+    "sortBest": "Beste zuerst",
+    "sortCheapest": "Günstigste zuerst",
+    "sortPriciest": "Teuerste zuerst",
+    "categoriesLabel": "Kategorien",
+    "allCategories": "Alle",
+    "noResults": "Keine Produkte gefunden. Ändere die Suche oder die Kategorie."
+  },
+  "categories": {
+    "kitchen": {
+      "name": "Küche",
+      "description": "Geräte, die das Kochen verkürzen und die Stromrechnung senken."
+    },
+    "tools": {
+      "name": "Werkzeuge",
+      "description": "Elektrowerkzeuge für Montage, Reparaturen und Renovierung."
+    },
+    "home": {
+      "name": "Zuhause",
+      "description": "Große Haushaltsgeräte, die viele Jahre halten."
+    },
+    "cleaning": {
+      "name": "Reinigung",
+      "description": "Staubsauger und Roboter, die Zeit und Mühe sparen."
+    }
+  },
+  "card": {
+    "editorial": "Redaktionsnote",
+    "users": "Bewertungen",
+    "noReviews": "Keine Bewertungen",
+    "checkPrice": "Preis prüfen",
+    "seeReviews": "Bewertungen ansehen",
+    "addReview": "Bewertung abgeben",
+    "shop": "Shop",
+    "count": "{count, plural, one {# Bewertung} other {# Bewertungen}}"
+  },
+  "productPage": {
+    "back": "Zurück zum Ranking",
+    "description": "Beschreibung",
+    "pros": "Vorteile",
+    "cons": "Nachteile",
+    "specs": "Technische Daten",
+    "priceNote": "Richtpreis, aktuellen Preis bitte im Shop prüfen.",
+    "rankScore": "Ranking-Wert"
+  },
+  "reviews": {
+    "title": "Nutzerbewertungen",
+    "count": "{count, plural, one {# Bewertung} other {# Bewertungen}}",
+    "none": "Noch keine Bewertungen. Sei der Erste!",
+    "originalLanguage": "Bewertungen werden in der Sprache angezeigt, in der sie geschrieben wurden.",
+    "add": "Bewertung abgeben",
+    "name": "Name",
+    "rating": "Bewertung",
+    "text": "Deine Bewertung",
+    "moderationHint": "Bewertungen werden automatisch geprüft: keine Schimpfwörter, Beleidigungen, Links oder Spam.",
+    "submit": "Bewertung senden",
+    "sending": "Wird gesendet…",
+    "thanks": "Danke! Deine Bewertung wurde hinzugefügt.",
+    "moderationRejected": "Die Bewertung hat die Moderation nicht bestanden. Entferne Schimpfwörter, Links oder Unsinn und versuche es erneut.",
+    "invalid": "Prüfe das Formular: Name, Bewertung 1-5 und Text (mind. 10 Zeichen).",
+    "error": "Die Bewertung konnte nicht gespeichert werden. Bitte versuche es später erneut."
+  },
+  "specLabels": {
+    "capacity": "Fassungsvermögen",
+    "power": "Leistung",
+    "temperature": "Temperatur",
+    "voltage": "Spannung",
+    "torque": "Drehmoment",
+    "battery": "Akkus",
+    "runtime": "Laufzeit",
+    "suction": "Saugkraft",
+    "weight": "Gewicht",
+    "spin": "Schleuderdrehzahl",
+    "energyClass": "Energieklasse",
+    "pressure": "Druck",
+    "tank": "Wassertank",
+    "noise": "Lautstärke"
+  },
+  "product": {
+    "air-fryer": {
+      "name": "Heißluftfritteuse 5,5 L",
+      "description": "Eine geräumige Heißluftfritteuse, die im Alltag den Backofen ersetzt und weniger Strom verbraucht.",
+      "pros": {
+        "1": "Verbraucht deutlich weniger Strom als ein Backofen",
+        "2": "Heizt schnell auf und gart gleichmäßig",
+        "3": "Korb ist spülmaschinenfest"
+      },
+      "cons": {
+        "1": "Braucht viel Platz auf der Arbeitsplatte",
+        "2": "Lüfter ist bei hoher Temperatur lauter"
+      }
+    },
+    "cordless-drill": {
+      "name": "Akku-Bohrschrauber 18 V",
+      "description": "Ein vielseitiger Akku-Bohrschrauber für Möbelmontage und Renovierungsarbeiten.",
+      "pros": {
+        "1": "Zwei Akkus im Lieferumfang",
+        "2": "Viel Leistung für den Preis",
+        "3": "Bequemes, gut ausbalanciertes Gehäuse"
+      },
+      "cons": {
+        "1": "Ladegerät lädt recht langsam",
+        "2": "Bohrfutter aus Kunststoff"
+      }
+    },
+    "cordless-vacuum": {
+      "name": "Akku-Staubsauger",
+      "description": "Ein leichter Stielsauger mit starker Saugkraft, der in Wohnung und Auto einen klassischen Sauger ersetzt.",
+      "pros": {
+        "1": "Bis zu 60 Minuten Laufzeit pro Ladung",
+        "2": "Leicht und wendig",
+        "3": "Sehr gut bei Tierhaaren"
+      },
+      "cons": {
+        "1": "Kleiner Staubbehälter",
+        "2": "Ersatzakku ist teuer"
+      }
+    },
+    "washing-machine": {
+      "name": "Waschmaschine 8 kg",
+      "description": "Ein Frontlader mit großer Trommel, hoher Energieeffizienz und leisem Betrieb.",
+      "pros": {
+        "1": "Geringer Strom- und Wasserverbrauch",
+        "2": "Leise beim Schleudern",
+        "3": "Schnellprogramm in 30 Minuten"
+      },
+      "cons": {
+        "1": "Lieferung und Installation kosten extra",
+        "2": "Kurzes Netzkabel"
+      }
+    },
+    "espresso-machine": {
+      "name": "Espressomaschine",
+      "description": "Eine Espressomaschine mit 15 bar und Milchaufschäumer für echten Kaffee zu Hause.",
+      "pros": {
+        "1": "Heizt schnell auf",
+        "2": "Dichter, lang haltender Milchschaum",
+        "3": "Großer Wassertank"
+      },
+      "cons": {
+        "1": "Muss regelmäßig entkalkt werden",
+        "2": "Mahlgrad und Anpressen erfordern Übung"
+      }
+    },
+    "robot-vacuum": {
+      "name": "Saugroboter",
+      "description": "Ein Roboter mit Raumkartierung und Wischfunktion, der deine Böden ohne dein Zutun pflegt.",
+      "pros": {
+        "1": "Intelligente Kartierung und Sperrzonen",
+        "2": "Steuerung per App",
+        "3": "Saugt und wischt in einem Durchgang"
+      },
+      "cons": {
+        "1": "Hat Probleme mit dunklen Teppichen",
+        "2": "Behälter muss oft geleert werden"
+      }
+    }
+  }
+}
