@@ -1,2 +1,0 @@
-import {getTranslations,setRequestLocale} from 'next-intl/server';
-export default async function AboutPage({params}:{params:Promise<{locale:string}>}){const {locale}=await params;setRequestLocale(locale);const t=await getTranslations('oNas');return <article className="about-page"><span className="eyebrow">MEZ WORKS</span><h1>{t('headline')}</h1><div className="about-rule"/><p>{t('body')}</p></article>}
