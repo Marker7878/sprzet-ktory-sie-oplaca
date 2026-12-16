@@ -11,11 +11,10 @@ export interface ProductView extends Product {
 async function loadProducts(): Promise<Product[]> {
   const sb = getSupabase();
   if (!sb) return SEED_PRODUCTS;
-  const { data, error } = await sb.from('products').select('id,slug,category,price_gbp,shop,editorial_score');
+  const { data, error } = await sb.from('products').select('id,slug,category,price_gbp,shop,editorial_score,ranking_position');
   if (error || !data?.length) return SEED_PRODUCTS;
   return (data as Product[])
-    .filter((p) => p.slug in SPECS) // tylko produkty, które mają tłumaczenia
-    .map((p) => ({ ...p, price_gbp: Number(p.price_gbp), editorial_score: Number(p.editorial_score) }));
+     .map((p) => ({ ...p, category: (p.category as string) === 'home' ? 'home-saving' : p.category, price_gbp: Number(p.price_gbp), editorial_score: Number(p.editorial_score), ranking_position: p.ranking_position == null ? null : Number(p.ranking_position) } as Product));
 }
 
 async function loadStats(): Promise<Map<string, { sum: number; count: number }>> {

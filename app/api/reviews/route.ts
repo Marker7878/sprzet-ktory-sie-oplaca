@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import { moderateReview } from '@/lib/moderation';
-import { getSupabase } from '@/lib/supabase';
+import { getSupabaseAdmin } from '@/lib/supabase';
 import { routing } from '@/i18n/routing';
 
 export async function POST(req: Request) {
@@ -20,7 +20,7 @@ export async function POST(req: Request) {
   const verdict = moderateReview({ author: name, body: text });
   if (!verdict.ok) return NextResponse.json({ error: 'moderation' }, { status: 422 });
 
-  const sb = getSupabase();
+  const sb = getSupabaseAdmin();
   if (!sb) return NextResponse.json({ error: 'unavailable' }, { status: 503 });
   const { data: product } = await sb.from('products').select('id').eq('slug', slug).maybeSingle();
   if (!product) return NextResponse.json({ error: 'not_found' }, { status: 404 });

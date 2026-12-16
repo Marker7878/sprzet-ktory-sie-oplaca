@@ -4,8 +4,10 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
 import Stars from '@/components/Stars';
 import ReviewsSection from '@/components/ReviewsSection';
+import ProductImage from '@/components/ProductImage';
 import { getProduct, getReviews } from '@/lib/data';
 import { SPECS } from '@/lib/products';
+import { OPERATING_COSTS } from '@/lib/operating-costs';
 
 export const dynamic = 'force-dynamic';
 
@@ -33,6 +35,8 @@ export default async function ProductPage({ params }: Props) {
     getReviews(product.id)
   ]);
   const href = '#';
+  const specs = SPECS[slug] ?? [];
+  const runningCost = OPERATING_COSTS[product.category];
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-8">
@@ -45,6 +49,11 @@ export default async function ProductPage({ params }: Props) {
             <h1 className="mt-2 text-3xl font-extrabold tracking-tight sm:text-4xl">{t(`${slug}.name`)}</h1>
           </header>
 
+          <section className="grid grid-cols-2 gap-3 sm:grid-cols-4" aria-label="Product photos">
+            {[1,2,3,4].map((n) => <div key={n} className="aspect-square overflow-hidden rounded-xl bg-stone-200">
+              <ProductImage src={`/images/${slug}-${n}.webp`} alt={`${t(`${slug}.name`)} – ${n}`} />
+            </div>)}
+          </section>
           <section>
             <h2 className="text-xl font-bold">{tp('description')}</h2>
             <p className="mt-2 max-w-2xl text-slate-700">{t(`${slug}.description`)}</p>
@@ -65,11 +74,17 @@ export default async function ProductPage({ params }: Props) {
             </section>
           </div>
 
+          <section className="rounded-xl border border-orange-200 bg-orange-50 p-4">
+            <h2 className="font-bold text-slate-900">{tp('monthlyCostTitle')}</h2>
+            <p className="mt-1 text-2xl font-black text-orange-700">£{runningCost.low}–£{runningCost.high} / {locale === 'pl' ? 'miesiąc' : locale === 'de' ? 'Monat' : locale === 'fr' ? 'mois' : 'month'}</p>
+            <p className="mt-1 text-sm text-slate-600">{tp('monthlyCostNote')}</p>
+          </section>
+
           <section>
             <h2 className="text-xl font-bold">{tp('specs')}</h2>
             <table className="mt-2 w-full max-w-xl overflow-hidden rounded-lg border border-slate-200 bg-white text-sm">
               <tbody>
-                {SPECS[slug].map(([key, value]) => (
+                {specs.map(([key, value]) => (
                   <tr key={key} className="border-b border-slate-100 last:border-0">
                     <th scope="row" className="w-1/2 bg-slate-50 px-3 py-2 text-left font-medium text-slate-600">{ts(key)}</th>
                     <td className="px-3 py-2">{value}</td>
