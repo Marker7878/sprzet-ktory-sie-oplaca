@@ -1,0 +1,1010 @@
+{
+  "meta": {
+    "title": "Geräte, die sich lohnen",
+    "description": "Ranking, Vergleich und Nutzerbewertungen nützlicher Haushaltsgeräte für Menschen im Vereinigten Königreich. Wir empfehlen nur Geräte, die sich wirklich lohnen."
+  },
+  "header": {
+    "siteName": "Geräte, die sich lohnen",
+    "language": "Sprache",
+    "home": "Startseite",
+    "rankings": "Rankings",
+    "about": "Über uns",
+    "findRanking": "Ranking finden"
+  },
+  "footer": {
+    "about": "Geräte, die sich lohnen",
+    "affiliate": "Einige Links sind Affiliate-Links: Wenn du darüber kaufst, erhalten wir eventuell eine Provision, für dich entstehen keine Mehrkosten. Preise sind Richtwerte in Pfund (£).",
+    "rights": "Alle Rechte vorbehalten.",
+    "tagline": "Wir helfen dir in Großbritannien und in ganz Europa, bewusst zu kaufen, ohne zu viel zu bezahlen - dank eures Beitrags und der Bewertungen der Nutzer.",
+    "aboutTitle": "Über uns",
+    "who": "Wer wir sind",
+    "testing": "Wie wir testen",
+    "contact": "Kontakt",
+    "legalTitle": "Rechtliche Hinweise",
+    "terms": "Nutzungsbedingungen — Inhalt folgt",
+    "privacy": "Datenschutz — Inhalt folgt",
+    "cookies": "Cookie-Richtlinie",
+    "conditions": "Nutzungsbedingungen",
+    "affiliateInfo": "Affiliate-Hinweis",
+    "categoriesTitle": "Kategorien",
+    "category_kitchen": "Küche",
+    "category_cleaning": "Reinigung",
+    "category_tools": "Werkzeuge",
+    "category_garden": "Garten",
+    "category_home-saving": "Zuhause & Sparen",
+    "category_kids-family": "Kinder & Familie",
+    "newsletter": "Newsletter",
+    "newsletterText": "Erhalte neue Rankings und Angebote.",
+    "email": "E-Mail-Adresse",
+    "subscribe": "Anmelden"
+  },
+  "home": {
+    "title": "Finde die beste Ausstattung für dein Zuhause.",
+    "subtitle": "Wir vergleichen, testen und wählen starke Produkte in sechs Kategorien aus – damit du bewusst kaufst und nicht zu viel bezahlst.",
+    "searchLabel": "Produkt suchen",
+    "searchPlaceholder": "Nach Produktnamen suchen…",
+    "sortLabel": "Sortieren:",
+    "sortBest": "Beste zuerst",
+    "sortCheapest": "Günstigste zuerst",
+    "sortPriciest": "Teuerste zuerst",
+    "categoriesLabel": "Kategorien",
+    "allCategories": "Alle",
+    "noResults": "Keine Produkte gefunden. Ändere die Suche oder die Kategorie.",
+    "eyebrow": "RANKINGS FÜR HAUS & HEIMWERKEN",
+    "proof1": "Unabhängige Tests",
+    "proof2": "Verlässliche Rankings",
+    "proof3": "Über 2 Mio. Leser jährlich",
+    "categoriesTitle": "Wonach suchst du?",
+    "categoriesIntro": "Wähle eine Kategorie und entdecke aktuelle Rankings, Tests und Empfehlungen.",
+    "productsCount": "Produkte",
+    "viewRanking": "Ranking ansehen"
+  },
+  "categories": {
+    "kitchen": {
+      "name": "Küche",
+      "description": "Geräte, die das Kochen verkürzen und die Stromrechnung senken."
+    },
+    "tools": {
+      "name": "Werkzeuge",
+      "description": "Elektrowerkzeuge für Montage, Reparaturen und Renovierung."
+    },
+    "home": {
+      "name": "Zuhause",
+      "description": "Große Haushaltsgeräte, die viele Jahre halten."
+    },
+    "cleaning": {
+      "name": "Reinigung",
+      "description": "Staubsauger und Roboter, die Zeit und Mühe sparen."
+    },
+    "garden": {
+      "name": "Garten",
+      "description": "Rasenmäher, Trimmer, Grills und Gartengeräte."
+    },
+    "home-saving": {
+      "name": "Zuhause & Sparen",
+      "description": "Energiesparende Geräte, Smart Home und niedrigere Rechnungen."
+    },
+    "kids-family": {
+      "name": "Kinder & Familie",
+      "description": "Kinderwagen, Autositze, Spielzeug und Sicherheit."
+    }
+  },
+  "card": {
+    "editorial": "Redaktionsnote",
+    "users": "Bewertungen",
+    "noReviews": "Keine Bewertungen",
+    "checkPrice": "Preis prüfen",
+    "seeReviews": "Bewertungen ansehen",
+    "addReview": "Bewertung abgeben",
+    "shop": "Shop",
+    "count": "{count, plural, one {# Bewertung} other {# Bewertungen}}"
+  },
+  "productPage": {
+    "back": "Zurück zum Ranking",
+    "description": "Beschreibung",
+    "pros": "Vorteile",
+    "cons": "Nachteile",
+    "specs": "Technische Daten",
+    "priceNote": "Richtpreis, aktuellen Preis bitte im Shop prüfen.",
+    "rankScore": "Ranking-Wert",
+    "monthlyCostTitle": "Geschätzte monatliche Betriebskosten",
+    "monthlyCostNote": "Richtwert für typische Nutzung im Vereinigten Königreich. Dies ist eine Kategorie-Schätzung, keine Messung dieses Modells; Tarif, Nutzung und Verschleißteile verändern die Kosten."
+  },
+  "reviews": {
+    "title": "Nutzerbewertungen",
+    "count": "{count, plural, one {# Bewertung} other {# Bewertungen}}",
+    "none": "Noch keine Bewertungen. Sei der Erste!",
+    "originalLanguage": "Bewertungen werden in der Sprache angezeigt, in der sie geschrieben wurden.",
+    "add": "Bewertung abgeben",
+    "name": "Name",
+    "rating": "Bewertung",
+    "text": "Deine Bewertung",
+    "moderationHint": "Bewertungen werden automatisch geprüft: keine Schimpfwörter, Beleidigungen, Links oder Spam.",
+    "submit": "Bewertung senden",
+    "sending": "Wird gesendet…",
+    "thanks": "Danke! Deine Bewertung wurde hinzugefügt.",
+    "moderationRejected": "Die Bewertung hat die Moderation nicht bestanden. Entferne Schimpfwörter, Links oder Unsinn und versuche es erneut.",
+    "invalid": "Prüfe das Formular: Name, Bewertung 1-5 und Text (mind. 10 Zeichen).",
+    "error": "Die Bewertung konnte nicht gespeichert werden. Bitte versuche es später erneut."
+  },
+  "specLabels": {
+    "capacity": "Fassungsvermögen",
+    "power": "Leistung",
+    "temperature": "Temperatur",
+    "voltage": "Spannung",
+    "torque": "Drehmoment",
+    "battery": "Akkus",
+    "runtime": "Laufzeit",
+    "suction": "Saugkraft",
+    "weight": "Gewicht",
+    "spin": "Schleuderdrehzahl",
+    "energyClass": "Energieklasse",
+    "pressure": "Druck",
+    "tank": "Wassertank",
+    "noise": "Lautstärke"
+  },
+  "product": {
+    "air-fryer": {
+      "name": "Heißluftfritteuse 5,5 L",
+      "description": "Eine geräumige Heißluftfritteuse, die im Alltag den Backofen ersetzt und weniger Strom verbraucht.",
+      "pros": {
+        "1": "Verbraucht deutlich weniger Strom als ein Backofen",
+        "2": "Heizt schnell auf und gart gleichmäßig",
+        "3": "Korb ist spülmaschinenfest"
+      },
+      "cons": {
+        "1": "Braucht viel Platz auf der Arbeitsplatte",
+        "2": "Lüfter ist bei hoher Temperatur lauter"
+      }
+    },
+    "cordless-drill": {
+      "name": "Akku-Bohrschrauber 18 V",
+      "description": "Ein vielseitiger Akku-Bohrschrauber für Möbelmontage und Renovierungsarbeiten.",
+      "pros": {
+        "1": "Zwei Akkus im Lieferumfang",
+        "2": "Viel Leistung für den Preis",
+        "3": "Bequemes, gut ausbalanciertes Gehäuse"
+      },
+      "cons": {
+        "1": "Ladegerät lädt recht langsam",
+        "2": "Bohrfutter aus Kunststoff"
+      }
+    },
+    "cordless-vacuum": {
+      "name": "Akku-Staubsauger",
+      "description": "Ein leichter Stielsauger mit starker Saugkraft, der in Wohnung und Auto einen klassischen Sauger ersetzt.",
+      "pros": {
+        "1": "Bis zu 60 Minuten Laufzeit pro Ladung",
+        "2": "Leicht und wendig",
+        "3": "Sehr gut bei Tierhaaren"
+      },
+      "cons": {
+        "1": "Kleiner Staubbehälter",
+        "2": "Ersatzakku ist teuer"
+      }
+    },
+    "washing-machine": {
+      "name": "Waschmaschine 8 kg",
+      "description": "Ein Frontlader mit großer Trommel, hoher Energieeffizienz und leisem Betrieb.",
+      "pros": {
+        "1": "Geringer Strom- und Wasserverbrauch",
+        "2": "Leise beim Schleudern",
+        "3": "Schnellprogramm in 30 Minuten"
+      },
+      "cons": {
+        "1": "Lieferung und Installation kosten extra",
+        "2": "Kurzes Netzkabel"
+      }
+    },
+    "espresso-machine": {
+      "name": "Espressomaschine",
+      "description": "Eine Espressomaschine mit 15 bar und Milchaufschäumer für echten Kaffee zu Hause.",
+      "pros": {
+        "1": "Heizt schnell auf",
+        "2": "Dichter, lang haltender Milchschaum",
+        "3": "Großer Wassertank"
+      },
+      "cons": {
+        "1": "Muss regelmäßig entkalkt werden",
+        "2": "Mahlgrad und Anpressen erfordern Übung"
+      }
+    },
+    "robot-vacuum": {
+      "name": "Saugroboter",
+      "description": "Ein Roboter mit Raumkartierung und Wischfunktion, der deine Böden ohne dein Zutun pflegt.",
+      "pros": {
+        "1": "Intelligente Kartierung und Sperrzonen",
+        "2": "Steuerung per App",
+        "3": "Saugt und wischt in einem Durchgang"
+      },
+      "cons": {
+        "1": "Hat Probleme mit dunklen Teppichen",
+        "2": "Behälter muss oft geleert werden"
+      }
+    },
+    "ninja-foodi-dual-zone-air-fryer": {
+      "name": "Ninja Foodi Dual Zone Air Fryer",
+      "description": "Ninja Foodi Dual Zone Air Fryer ist für alltägliche Aufgaben in der Küche gedacht. Es kann sich lohnen, wenn du regelmäßig kochst und die Funktionen tatsächlich nutzt, statt mehrere Einzelgeräte zu kaufen. Der Haken: Vergleiche Fassungsvermögen, Maße, Stromaufnahme und Zubehörkosten; viele Programme bedeuten nicht automatisch mehr Komfort.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "philips-dual-basket-air-fryer": {
+      "name": "Philips Dual Basket Air Fryer",
+      "description": "Philips Dual Basket Air Fryer ist für alltägliche Aufgaben in der Küche gedacht. Es kann sich lohnen, wenn du regelmäßig kochst und die Funktionen tatsächlich nutzt, statt mehrere Einzelgeräte zu kaufen. Der Haken: Vergleiche Fassungsvermögen, Maße, Stromaufnahme und Zubehörkosten; viele Programme bedeuten nicht automatisch mehr Komfort.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "cosori-turboblaze-air-fryer": {
+      "name": "Cosori TurboBlaze Air Fryer",
+      "description": "Cosori TurboBlaze Air Fryer ist für alltägliche Aufgaben in der Küche gedacht. Es kann sich lohnen, wenn du regelmäßig kochst und die Funktionen tatsächlich nutzt, statt mehrere Einzelgeräte zu kaufen. Der Haken: Vergleiche Fassungsvermögen, Maße, Stromaufnahme und Zubehörkosten; viele Programme bedeuten nicht automatisch mehr Komfort.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "instant-vortex-plus-air-fryer": {
+      "name": "Instant Vortex Plus Air Fryer",
+      "description": "Instant Vortex Plus Air Fryer ist für alltägliche Aufgaben in der Küche gedacht. Es kann sich lohnen, wenn du regelmäßig kochst und die Funktionen tatsächlich nutzt, statt mehrere Einzelgeräte zu kaufen. Der Haken: Vergleiche Fassungsvermögen, Maße, Stromaufnahme und Zubehörkosten; viele Programme bedeuten nicht automatisch mehr Komfort.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "tefal-easy-fry-air-fryer": {
+      "name": "Tefal Easy Fry Air Fryer",
+      "description": "Tefal Easy Fry Air Fryer ist für alltägliche Aufgaben in der Küche gedacht. Es kann sich lohnen, wenn du regelmäßig kochst und die Funktionen tatsächlich nutzt, statt mehrere Einzelgeräte zu kaufen. Der Haken: Vergleiche Fassungsvermögen, Maße, Stromaufnahme und Zubehörkosten; viele Programme bedeuten nicht automatisch mehr Komfort.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "ninja-foodi-multi-cooker": {
+      "name": "Ninja Foodi Multi-Cooker",
+      "description": "Ninja Foodi Multi-Cooker ist für alltägliche Aufgaben in der Küche gedacht. Es kann sich lohnen, wenn du regelmäßig kochst und die Funktionen tatsächlich nutzt, statt mehrere Einzelgeräte zu kaufen. Der Haken: Vergleiche Fassungsvermögen, Maße, Stromaufnahme und Zubehörkosten; viele Programme bedeuten nicht automatisch mehr Komfort.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "instant-pot-duo-multi-cooker": {
+      "name": "Instant Pot Duo Multi-Cooker",
+      "description": "Instant Pot Duo Multi-Cooker ist für alltägliche Aufgaben in der Küche gedacht. Es kann sich lohnen, wenn du regelmäßig kochst und die Funktionen tatsächlich nutzt, statt mehrere Einzelgeräte zu kaufen. Der Haken: Vergleiche Fassungsvermögen, Maße, Stromaufnahme und Zubehörkosten; viele Programme bedeuten nicht automatisch mehr Komfort.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "kenwood-kmix-stand-mixer": {
+      "name": "Kenwood kMix Stand Mixer",
+      "description": "Kenwood kMix Stand Mixer ist für alltägliche Aufgaben in der Küche gedacht. Es kann sich lohnen, wenn du regelmäßig kochst und die Funktionen tatsächlich nutzt, statt mehrere Einzelgeräte zu kaufen. Der Haken: Vergleiche Fassungsvermögen, Maße, Stromaufnahme und Zubehörkosten; viele Programme bedeuten nicht automatisch mehr Komfort.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "bosch-mum-series-food-processor": {
+      "name": "Bosch MUM Series Food Processor",
+      "description": "Bosch MUM Series Food Processor ist für alltägliche Aufgaben in der Küche gedacht. Es kann sich lohnen, wenn du regelmäßig kochst und die Funktionen tatsächlich nutzt, statt mehrere Einzelgeräte zu kaufen. Der Haken: Vergleiche Fassungsvermögen, Maße, Stromaufnahme und Zubehörkosten; viele Programme bedeuten nicht automatisch mehr Komfort.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "de-longhi-dedica-espresso-machine": {
+      "name": "De’Longhi Dedica Espresso Machine",
+      "description": "De’Longhi Dedica Espresso Machine ist für alltägliche Aufgaben in der Küche gedacht. Es kann sich lohnen, wenn du regelmäßig kochst und die Funktionen tatsächlich nutzt, statt mehrere Einzelgeräte zu kaufen. Der Haken: Vergleiche Fassungsvermögen, Maße, Stromaufnahme und Zubehörkosten; viele Programme bedeuten nicht automatisch mehr Komfort.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "shark-stratos-cordless-vacuum": {
+      "name": "Shark Stratos Cordless Vacuum",
+      "description": "Shark Stratos Cordless Vacuum soll die regelmäßige Reinigung im Haushalt erleichtern. Es ist besonders sinnvoll, wenn die Bauart zu Böden, Teppichen und Tierhaaren passt. Der Haken: Prüfe die Kosten für Filter, Beutel oder Bürsten sowie einen möglichen Akkuwechsel.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "dyson-v8-cordless-vacuum": {
+      "name": "Dyson V8 Cordless Vacuum",
+      "description": "Dyson V8 Cordless Vacuum soll die regelmäßige Reinigung im Haushalt erleichtern. Es ist besonders sinnvoll, wenn die Bauart zu Böden, Teppichen und Tierhaaren passt. Der Haken: Prüfe die Kosten für Filter, Beutel oder Bürsten sowie einen möglichen Akkuwechsel.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "dyson-v15-detect-vacuum": {
+      "name": "Dyson V15 Detect Vacuum",
+      "description": "Dyson V15 Detect Vacuum soll die regelmäßige Reinigung im Haushalt erleichtern. Es ist besonders sinnvoll, wenn die Bauart zu Böden, Teppichen und Tierhaaren passt. Der Haken: Prüfe die Kosten für Filter, Beutel oder Bürsten sowie einen möglichen Akkuwechsel.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "henry-hvr160-vacuum-cleaner": {
+      "name": "Henry HVR160 Vacuum Cleaner",
+      "description": "Henry HVR160 Vacuum Cleaner soll die regelmäßige Reinigung im Haushalt erleichtern. Es ist besonders sinnvoll, wenn die Bauart zu Böden, Teppichen und Tierhaaren passt. Der Haken: Prüfe die Kosten für Filter, Beutel oder Bürsten sowie einen möglichen Akkuwechsel.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "shark-detect-pro-cordless-vacuum": {
+      "name": "Shark Detect Pro Cordless Vacuum",
+      "description": "Shark Detect Pro Cordless Vacuum soll die regelmäßige Reinigung im Haushalt erleichtern. Es ist besonders sinnvoll, wenn die Bauart zu Böden, Teppichen und Tierhaaren passt. Der Haken: Prüfe die Kosten für Filter, Beutel oder Bürsten sowie einen möglichen Akkuwechsel.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "eufy-x10-pro-omni-robot-vacuum": {
+      "name": "Eufy X10 Pro Omni Robot Vacuum",
+      "description": "Eufy X10 Pro Omni Robot Vacuum soll die regelmäßige Reinigung im Haushalt erleichtern. Es ist besonders sinnvoll, wenn die Bauart zu Böden, Teppichen und Tierhaaren passt. Der Haken: Prüfe die Kosten für Filter, Beutel oder Bürsten sowie einen möglichen Akkuwechsel.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "roborock-qrevo-robot-vacuum": {
+      "name": "Roborock Qrevo Robot Vacuum",
+      "description": "Roborock Qrevo Robot Vacuum soll die regelmäßige Reinigung im Haushalt erleichtern. Es ist besonders sinnvoll, wenn die Bauart zu Böden, Teppichen und Tierhaaren passt. Der Haken: Prüfe die Kosten für Filter, Beutel oder Bürsten sowie einen möglichen Akkuwechsel.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "eufy-clean-x8-pro-robot-vacuum": {
+      "name": "Eufy Clean X8 Pro Robot Vacuum",
+      "description": "Eufy Clean X8 Pro Robot Vacuum soll die regelmäßige Reinigung im Haushalt erleichtern. Es ist besonders sinnvoll, wenn die Bauart zu Böden, Teppichen und Tierhaaren passt. Der Haken: Prüfe die Kosten für Filter, Beutel oder Bürsten sowie einen möglichen Akkuwechsel.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "vax-spotwash-spot-cleaner": {
+      "name": "Vax SpotWash Spot Cleaner",
+      "description": "Vax SpotWash Spot Cleaner soll die regelmäßige Reinigung im Haushalt erleichtern. Es ist besonders sinnvoll, wenn die Bauart zu Böden, Teppichen und Tierhaaren passt. Der Haken: Prüfe die Kosten für Filter, Beutel oder Bürsten sowie einen möglichen Akkuwechsel.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "kärcher-wd-3-wet-and-dry-vacuum": {
+      "name": "Kärcher WD 3 Wet and Dry Vacuum",
+      "description": "Kärcher WD 3 Wet and Dry Vacuum soll die regelmäßige Reinigung im Haushalt erleichtern. Es ist besonders sinnvoll, wenn die Bauart zu Böden, Teppichen und Tierhaaren passt. Der Haken: Prüfe die Kosten für Filter, Beutel oder Bürsten sowie einen möglichen Akkuwechsel.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "bosch-professional-18v-drill-driver": {
+      "name": "Bosch Professional 18V Drill Driver",
+      "description": "Bosch Professional 18V Drill Driver ist eine Option für Heimwerkstatt und Reparaturen. Ob es sich lohnt, hängt von der Nutzungshäufigkeit und der Kompatibilität mit deinem Akkusystem ab. Der Haken: Vergleiche Solo- und Set-Version, Akku und Ladegerät, Drehmoment, Garantie und Ersatzteilversorgung.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "dewalt-18v-xr-combi-drill": {
+      "name": "DeWalt 18V XR Combi Drill",
+      "description": "DeWalt 18V XR Combi Drill ist eine Option für Heimwerkstatt und Reparaturen. Ob es sich lohnt, hängt von der Nutzungshäufigkeit und der Kompatibilität mit deinem Akkusystem ab. Der Haken: Vergleiche Solo- und Set-Version, Akku und Ladegerät, Drehmoment, Garantie und Ersatzteilversorgung.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "makita-dhp484-combi-drill": {
+      "name": "Makita DHP484 Combi Drill",
+      "description": "Makita DHP484 Combi Drill ist eine Option für Heimwerkstatt und Reparaturen. Ob es sich lohnt, hängt von der Nutzungshäufigkeit und der Kompatibilität mit deinem Akkusystem ab. Der Haken: Vergleiche Solo- und Set-Version, Akku und Ladegerät, Drehmoment, Garantie und Ersatzteilversorgung.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "milwaukee-m18-drill-driver": {
+      "name": "Milwaukee M18 Drill Driver",
+      "description": "Milwaukee M18 Drill Driver ist eine Option für Heimwerkstatt und Reparaturen. Ob es sich lohnt, hängt von der Nutzungshäufigkeit und der Kompatibilität mit deinem Akkusystem ab. Der Haken: Vergleiche Solo- und Set-Version, Akku und Ladegerät, Drehmoment, Garantie und Ersatzteilversorgung.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "ryobi-one-drill-driver": {
+      "name": "Ryobi ONE+ Drill Driver",
+      "description": "Ryobi ONE+ Drill Driver ist eine Option für Heimwerkstatt und Reparaturen. Ob es sich lohnt, hängt von der Nutzungshäufigkeit und der Kompatibilität mit deinem Akkusystem ab. Der Haken: Vergleiche Solo- und Set-Version, Akku und Ladegerät, Drehmoment, Garantie und Ersatzteilversorgung.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "einhell-power-x-change-drill": {
+      "name": "Einhell Power X-Change Drill",
+      "description": "Einhell Power X-Change Drill ist eine Option für Heimwerkstatt und Reparaturen. Ob es sich lohnt, hängt von der Nutzungshäufigkeit und der Kompatibilität mit deinem Akkusystem ab. Der Haken: Vergleiche Solo- und Set-Version, Akku und Ladegerät, Drehmoment, Garantie und Ersatzteilversorgung.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "bosch-universalimpact-18v": {
+      "name": "Bosch UniversalImpact 18V",
+      "description": "Bosch UniversalImpact 18V ist eine Option für Heimwerkstatt und Reparaturen. Ob es sich lohnt, hängt von der Nutzungshäufigkeit und der Kompatibilität mit deinem Akkusystem ab. Der Haken: Vergleiche Solo- und Set-Version, Akku und Ladegerät, Drehmoment, Garantie und Ersatzteilversorgung.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "worx-wx354-brushless-drill": {
+      "name": "Worx WX354 Brushless Drill",
+      "description": "Worx WX354 Brushless Drill ist eine Option für Heimwerkstatt und Reparaturen. Ob es sich lohnt, hängt von der Nutzungshäufigkeit und der Kompatibilität mit deinem Akkusystem ab. Der Haken: Vergleiche Solo- und Set-Version, Akku und Ladegerät, Drehmoment, Garantie und Ersatzteilversorgung.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "stanley-fatmax-tool-set": {
+      "name": "Stanley FatMax Tool Set",
+      "description": "Stanley FatMax Tool Set ist eine Option für Heimwerkstatt und Reparaturen. Ob es sich lohnt, hängt von der Nutzungshäufigkeit und der Kompatibilität mit deinem Akkusystem ab. Der Haken: Vergleiche Solo- und Set-Version, Akku und Ladegerät, Drehmoment, Garantie und Ersatzteilversorgung.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "dewalt-18v-impact-driver": {
+      "name": "DeWalt 18V Impact Driver",
+      "description": "DeWalt 18V Impact Driver ist eine Option für Heimwerkstatt und Reparaturen. Ob es sich lohnt, hängt von der Nutzungshäufigkeit und der Kompatibilität mit deinem Akkusystem ab. Der Haken: Vergleiche Solo- und Set-Version, Akku und Ladegerät, Drehmoment, Garantie und Ersatzteilversorgung.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "bosch-universalgrasscut-18v-trimmer": {
+      "name": "Bosch UniversalGrassCut 18V Trimmer",
+      "description": "Bosch UniversalGrassCut 18V Trimmer kann bei saisonalen Arbeiten rund ums Haus helfen. Stimme das Gerät auf die Gartengröße und deine tatsächlichen Aufgaben ab. Der Haken: Berücksichtige Saisonbetrieb, Akku oder Kraftstoff, Lagerung und Verschleißteile.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "flymo-easistore-340r-lawn-mower": {
+      "name": "Flymo EasiStore 340R Lawn Mower",
+      "description": "Flymo EasiStore 340R Lawn Mower kann bei saisonalen Arbeiten rund ums Haus helfen. Stimme das Gerät auf die Gartengröße und deine tatsächlichen Aufgaben ab. Der Haken: Berücksichtige Saisonbetrieb, Akku oder Kraftstoff, Lagerung und Verschleißteile.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "einhell-ge-cm-18-33-li-mower": {
+      "name": "Einhell GE-CM 18/33 Li Mower",
+      "description": "Einhell GE-CM 18/33 Li Mower kann bei saisonalen Arbeiten rund ums Haus helfen. Stimme das Gerät auf die Gartengröße und deine tatsächlichen Aufgaben ab. Der Haken: Berücksichtige Saisonbetrieb, Akku oder Kraftstoff, Lagerung und Verschleißteile.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "worx-landroid-robotic-mower": {
+      "name": "Worx Landroid Robotic Mower",
+      "description": "Worx Landroid Robotic Mower kann bei saisonalen Arbeiten rund ums Haus helfen. Stimme das Gerät auf die Gartengröße und deine tatsächlichen Aufgaben ab. Der Haken: Berücksichtige Saisonbetrieb, Akku oder Kraftstoff, Lagerung und Verschleißteile.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "bosch-advancedhedgecut-36v-hedge-trimmer": {
+      "name": "Bosch AdvancedHedgeCut 36V Hedge Trimmer",
+      "description": "Bosch AdvancedHedgeCut 36V Hedge Trimmer kann bei saisonalen Arbeiten rund ums Haus helfen. Stimme das Gerät auf die Gartengröße und deine tatsächlichen Aufgaben ab. Der Haken: Berücksichtige Saisonbetrieb, Akku oder Kraftstoff, Lagerung und Verschleißteile.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "makita-dux60-garden-multi-tool": {
+      "name": "Makita DUX60 Garden Multi Tool",
+      "description": "Makita DUX60 Garden Multi Tool kann bei saisonalen Arbeiten rund ums Haus helfen. Stimme das Gerät auf die Gartengröße und deine tatsächlichen Aufgaben ab. Der Haken: Berücksichtige Saisonbetrieb, Akku oder Kraftstoff, Lagerung und Verschleißteile.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "kärcher-k4-power-control-pressure-washer": {
+      "name": "Kärcher K4 Power Control Pressure Washer",
+      "description": "Kärcher K4 Power Control Pressure Washer kann bei saisonalen Arbeiten rund ums Haus helfen. Stimme das Gerät auf die Gartengröße und deine tatsächlichen Aufgaben ab. Der Haken: Berücksichtige Saisonbetrieb, Akku oder Kraftstoff, Lagerung und Verschleißteile.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "bosch-easyaquatak-120-pressure-washer": {
+      "name": "Bosch EasyAquatak 120 Pressure Washer",
+      "description": "Bosch EasyAquatak 120 Pressure Washer kann bei saisonalen Arbeiten rund ums Haus helfen. Stimme das Gerät auf die Gartengröße und deine tatsächlichen Aufgaben ab. Der Haken: Berücksichtige Saisonbetrieb, Akku oder Kraftstoff, Lagerung und Verschleißteile.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "gardena-comfort-highflex-hose": {
+      "name": "Gardena Comfort HighFLEX Hose",
+      "description": "Gardena Comfort HighFLEX Hose kann bei saisonalen Arbeiten rund ums Haus helfen. Stimme das Gerät auf die Gartengröße und deine tatsächlichen Aufgaben ab. Der Haken: Berücksichtige Saisonbetrieb, Akku oder Kraftstoff, Lagerung und Verschleißteile.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "greenworks-40v-leaf-blower": {
+      "name": "Greenworks 40V Leaf Blower",
+      "description": "Greenworks 40V Leaf Blower kann bei saisonalen Arbeiten rund ums Haus helfen. Stimme das Gerät auf die Gartengröße und deine tatsächlichen Aufgaben ab. Der Haken: Berücksichtige Saisonbetrieb, Akku oder Kraftstoff, Lagerung und Verschleißteile.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "tado-smart-thermostat-x": {
+      "name": "tado° Smart Thermostat X",
+      "description": "tado° Smart Thermostat X ist dann sinnvoll, wenn es ein konkretes Haushaltsproblem löst und Energieverbrauch oder laufende Kosten besser steuerbar macht. Der Haken: Prüfe den Verbrauch im eigenen Einsatz, Installationskosten und Kompatibilität; ein Effizienzlabel garantiert nicht in jedem Haushalt Einsparungen.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "hive-thermostat-mini": {
+      "name": "Hive Thermostat Mini",
+      "description": "Hive Thermostat Mini ist dann sinnvoll, wenn es ein konkretes Haushaltsproblem löst und Energieverbrauch oder laufende Kosten besser steuerbar macht. Der Haken: Prüfe den Verbrauch im eigenen Einsatz, Installationskosten und Kompatibilität; ein Effizienzlabel garantiert nicht in jedem Haushalt Einsparungen.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "google-nest-learning-thermostat": {
+      "name": "Google Nest Learning Thermostat",
+      "description": "Google Nest Learning Thermostat ist dann sinnvoll, wenn es ein konkretes Haushaltsproblem löst und Energieverbrauch oder laufende Kosten besser steuerbar macht. Der Haken: Prüfe den Verbrauch im eigenen Einsatz, Installationskosten und Kompatibilität; ein Effizienzlabel garantiert nicht in jedem Haushalt Einsparungen.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "tp-link-tapo-smart-plug": {
+      "name": "TP-Link Tapo Smart Plug",
+      "description": "TP-Link Tapo Smart Plug ist dann sinnvoll, wenn es ein konkretes Haushaltsproblem löst und Energieverbrauch oder laufende Kosten besser steuerbar macht. Der Haken: Prüfe den Verbrauch im eigenen Einsatz, Installationskosten und Kompatibilität; ein Effizienzlabel garantiert nicht in jedem Haushalt Einsparungen.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "philips-hue-white-led-bulb": {
+      "name": "Philips Hue White LED Bulb",
+      "description": "Philips Hue White LED Bulb ist dann sinnvoll, wenn es ein konkretes Haushaltsproblem löst und Energieverbrauch oder laufende Kosten besser steuerbar macht. Der Haken: Prüfe den Verbrauch im eigenen Einsatz, Installationskosten und Kompatibilität; ein Effizienzlabel garantiert nicht in jedem Haushalt Einsparungen.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "ikea-trådfri-led-bulb": {
+      "name": "IKEA TRÅDFRI LED Bulb",
+      "description": "IKEA TRÅDFRI LED Bulb ist dann sinnvoll, wenn es ein konkretes Haushaltsproblem löst und Energieverbrauch oder laufende Kosten besser steuerbar macht. Der Haken: Prüfe den Verbrauch im eigenen Einsatz, Installationskosten und Kompatibilität; ein Effizienzlabel garantiert nicht in jedem Haushalt Einsparungen.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "samsung-ecobubble-washing-machine": {
+      "name": "Samsung EcoBubble Washing Machine",
+      "description": "Samsung EcoBubble Washing Machine ist dann sinnvoll, wenn es ein konkretes Haushaltsproblem löst und Energieverbrauch oder laufende Kosten besser steuerbar macht. Der Haken: Prüfe den Verbrauch im eigenen Einsatz, Installationskosten und Kompatibilität; ein Effizienzlabel garantiert nicht in jedem Haushalt Einsparungen.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "bosch-series-6-washing-machine": {
+      "name": "Bosch Series 6 Washing Machine",
+      "description": "Bosch Series 6 Washing Machine ist dann sinnvoll, wenn es ein konkretes Haushaltsproblem löst und Energieverbrauch oder laufende Kosten besser steuerbar macht. Der Haken: Prüfe den Verbrauch im eigenen Einsatz, Installationskosten und Kompatibilität; ein Effizienzlabel garantiert nicht in jedem Haushalt Einsparungen.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "hotpoint-activecare-washer-dryer": {
+      "name": "Hotpoint ActiveCare Washer Dryer",
+      "description": "Hotpoint ActiveCare Washer Dryer ist dann sinnvoll, wenn es ein konkretes Haushaltsproblem löst und Energieverbrauch oder laufende Kosten besser steuerbar macht. Der Haken: Prüfe den Verbrauch im eigenen Einsatz, Installationskosten und Kompatibilität; ein Effizienzlabel garantiert nicht in jedem Haushalt Einsparungen.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "meacodry-arete-one-dehumidifier": {
+      "name": "MeacoDry Arete One Dehumidifier",
+      "description": "MeacoDry Arete One Dehumidifier ist dann sinnvoll, wenn es ein konkretes Haushaltsproblem löst und Energieverbrauch oder laufende Kosten besser steuerbar macht. Der Haken: Prüfe den Verbrauch im eigenen Einsatz, Installationskosten und Kompatibilität; ein Effizienzlabel garantiert nicht in jedem Haushalt Einsparungen.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "joie-i-spin-360-car-seat": {
+      "name": "Joie i-Spin 360 Car Seat",
+      "description": "Joie i-Spin 360 Car Seat richtet sich an Familien, denen Alltagstauglichkeit und Sicherheit wichtig sind. Entscheidend sind Alter, Größe und Gewicht des Kindes sowie die konkrete Nutzung. Der Haken: Prüfe aktuelle Sicherheitsnormen, Passform und die Verfügbarkeit von Ersatzteilen und Zubehör.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "maxi-cosi-pebble-360-pro-car-seat": {
+      "name": "Maxi-Cosi Pebble 360 Pro Car Seat",
+      "description": "Maxi-Cosi Pebble 360 Pro Car Seat richtet sich an Familien, denen Alltagstauglichkeit und Sicherheit wichtig sind. Entscheidend sind Alter, Größe und Gewicht des Kindes sowie die konkrete Nutzung. Der Haken: Prüfe aktuelle Sicherheitsnormen, Passform und die Verfügbarkeit von Ersatzteilen und Zubehör.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "cybex-solution-g-i-fix-booster-seat": {
+      "name": "Cybex Solution G i-Fix Booster Seat",
+      "description": "Cybex Solution G i-Fix Booster Seat richtet sich an Familien, denen Alltagstauglichkeit und Sicherheit wichtig sind. Entscheidend sind Alter, Größe und Gewicht des Kindes sowie die konkrete Nutzung. Der Haken: Prüfe aktuelle Sicherheitsnormen, Passform und die Verfügbarkeit von Ersatzteilen und Zubehör.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "joie-mimzy-recline-highchair": {
+      "name": "Joie Mimzy Recline Highchair",
+      "description": "Joie Mimzy Recline Highchair richtet sich an Familien, denen Alltagstauglichkeit und Sicherheit wichtig sind. Entscheidend sind Alter, Größe und Gewicht des Kindes sowie die konkrete Nutzung. Der Haken: Prüfe aktuelle Sicherheitsnormen, Passform und die Verfügbarkeit von Ersatzteilen und Zubehör.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "stokke-tripp-trapp-highchair": {
+      "name": "Stokke Tripp Trapp Highchair",
+      "description": "Stokke Tripp Trapp Highchair richtet sich an Familien, denen Alltagstauglichkeit und Sicherheit wichtig sind. Entscheidend sind Alter, Größe und Gewicht des Kindes sowie die konkrete Nutzung. Der Haken: Prüfe aktuelle Sicherheitsnormen, Passform und die Verfügbarkeit von Ersatzteilen und Zubehör.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "tommee-tippee-video-baby-monitor": {
+      "name": "Tommee Tippee Video Baby Monitor",
+      "description": "Tommee Tippee Video Baby Monitor richtet sich an Familien, denen Alltagstauglichkeit und Sicherheit wichtig sind. Entscheidend sind Alter, Größe und Gewicht des Kindes sowie die konkrete Nutzung. Der Haken: Prüfe aktuelle Sicherheitsnormen, Passform und die Verfügbarkeit von Ersatzteilen und Zubehör.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "vtech-vm5254-baby-monitor": {
+      "name": "VTech VM5254 Baby Monitor",
+      "description": "VTech VM5254 Baby Monitor richtet sich an Familien, denen Alltagstauglichkeit und Sicherheit wichtig sind. Entscheidend sind Alter, Größe und Gewicht des Kindes sowie die konkrete Nutzung. Der Haken: Prüfe aktuelle Sicherheitsnormen, Passform und die Verfügbarkeit von Ersatzteilen und Zubehör.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "babybjörn-bouncer-bliss": {
+      "name": "BabyBjörn Bouncer Bliss",
+      "description": "BabyBjörn Bouncer Bliss richtet sich an Familien, denen Alltagstauglichkeit und Sicherheit wichtig sind. Entscheidend sind Alter, Größe und Gewicht des Kindes sowie die konkrete Nutzung. Der Haken: Prüfe aktuelle Sicherheitsnormen, Passform und die Verfügbarkeit von Ersatzteilen und Zubehör.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "nuna-trvl-compact-stroller": {
+      "name": "Nuna TRVL Compact Stroller",
+      "description": "Nuna TRVL Compact Stroller richtet sich an Familien, denen Alltagstauglichkeit und Sicherheit wichtig sind. Entscheidend sind Alter, Größe und Gewicht des Kindes sowie die konkrete Nutzung. Der Haken: Prüfe aktuelle Sicherheitsnormen, Passform und die Verfügbarkeit von Ersatzteilen und Zubehör.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    },
+    "chicco-next2me-bedside-crib": {
+      "name": "Chicco Next2Me Bedside Crib",
+      "description": "Chicco Next2Me Bedside Crib richtet sich an Familien, denen Alltagstauglichkeit und Sicherheit wichtig sind. Entscheidend sind Alter, Größe und Gewicht des Kindes sowie die konkrete Nutzung. Der Haken: Prüfe aktuelle Sicherheitsnormen, Passform und die Verfügbarkeit von Ersatzteilen und Zubehör.",
+      "pros": {
+        "1": "Nützliche Funktionen für alltägliche Aufgaben",
+        "2": "Zubehör ist gut erhältlich",
+        "3": "Für unterschiedliche Anforderungen geeignet"
+      },
+      "cons": {
+        "1": "Ausstattung und Daten variieren je nach Version",
+        "2": "Service- und Ersatzteilkosten vorher prüfen"
+      }
+    }
+  },
+  "oNas": {
+    "headline": "Wir helfen dir in Großbritannien und in ganz Europa, bewusst zu kaufen, ohne zu viel zu bezahlen - dank eures Beitrags und der Bewertungen der Nutzer.",
+    "body": "Wir sind MEZ WORKS – ein kleines, unabhängiges Team, das in Großbritannien lebt und Haushaltsgeräte selbst kauft. Uns störte, dass viele Online-Rankings in Wahrheit Werbung waren. Deshalb haben wir unser eigenes erstellt. Wir prüfen Rankings aus Großbritannien und Europa, lesen Hunderte echte Nutzerbewertungen und berechnen die Nutzungskosten – nicht nur den Kaufpreis, sondern auch Filter, Strom und Ersatzteile. Wir wählen in jeder Kategorie eine Top 10. Leser können ein elftes Produkt vorschlagen, das noch nicht in den Top 10 steht, ihrer Meinung nach aber dazugehört. Ihr stimmt ab und der stärkste Vorschlag kann ins Ranking aufgenommen werden. Unternehmen können keine Platzierung kaufen. Wenn du einen Shop-Link anklickst und etwas kaufst, kann der Händler uns eine kleine Provision zahlen. Dein Preis bleibt gleich. Diese Seite ist für Menschen in Großbritannien und Europa, die einmal und richtig kaufen möchten."
+  }
+}

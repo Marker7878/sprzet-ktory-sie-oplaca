@@ -1,0 +1,1010 @@
+{
+  "meta": {
+    "title": "Du matériel qui vaut le coup",
+    "description": "Classement, comparatif et avis d’utilisateurs sur du matériel utile pour les personnes vivant au Royaume-Uni. Nous ne recommandons que ce qui vaut vraiment son prix."
+  },
+  "header": {
+    "siteName": "Du matériel qui vaut le coup",
+    "language": "Langue",
+    "home": "Accueil",
+    "rankings": "Classements",
+    "about": "À propos",
+    "findRanking": "Trouver un classement"
+  },
+  "footer": {
+    "about": "Du matériel qui vaut le coup",
+    "affiliate": "Certains liens sont des liens d’affiliation : si vous achetez via ces liens, nous pouvons toucher une commission sans frais supplémentaires pour vous. Les prix sont indicatifs et exprimés en livres (£).",
+    "rights": "Tous droits réservés.",
+    "tagline": "Nous vous aidons au Royaume-Uni et en Europe à acheter malin, sans payer trop cher - grâce à votre contribution et aux avis des utilisateurs.",
+    "aboutTitle": "À propos",
+    "who": "Qui sommes-nous",
+    "testing": "Notre méthode de test",
+    "contact": "Contact",
+    "legalTitle": "Informations légales",
+    "terms": "Conditions du service — Contenu à compléter",
+    "privacy": "Politique de confidentialité — Contenu à compléter",
+    "cookies": "Politique relative aux cookies",
+    "conditions": "Conditions d’utilisation",
+    "affiliateInfo": "Information sur l’affiliation",
+    "categoriesTitle": "Catégories",
+    "category_kitchen": "Cuisine",
+    "category_cleaning": "Nettoyage",
+    "category_tools": "Outils",
+    "category_garden": "Jardin",
+    "category_home-saving": "Maison & économies",
+    "category_kids-family": "Enfants & famille",
+    "newsletter": "Newsletter",
+    "newsletterText": "Recevez les derniers classements et offres.",
+    "email": "Votre adresse e-mail",
+    "subscribe": "S’inscrire"
+  },
+  "home": {
+    "title": "Choisissez le meilleur équipement pour votre maison.",
+    "subtitle": "Nous comparons, testons et sélectionnons des produits dans six catégories pour vous aider à acheter en connaissance de cause, sans payer trop cher.",
+    "searchLabel": "Rechercher un produit",
+    "searchPlaceholder": "Rechercher par nom de produit…",
+    "sortLabel": "Trier :",
+    "sortBest": "Meilleurs d’abord",
+    "sortCheapest": "Moins chers d’abord",
+    "sortPriciest": "Plus chers d’abord",
+    "categoriesLabel": "Catégories",
+    "allCategories": "Toutes",
+    "noResults": "Aucun produit trouvé. Modifiez la recherche ou la catégorie.",
+    "eyebrow": "CLASSEMENTS POUR LA MAISON ET LE BRICOLAGE",
+    "proof1": "Tests indépendants",
+    "proof2": "Classements fiables",
+    "proof3": "Plus de 2 millions de lecteurs par an",
+    "categoriesTitle": "Que recherchez-vous ?",
+    "categoriesIntro": "Choisissez une catégorie et découvrez nos derniers classements, tests et recommandations.",
+    "productsCount": "produits",
+    "viewRanking": "Voir le classement"
+  },
+  "categories": {
+    "kitchen": {
+      "name": "Cuisine",
+      "description": "Des appareils qui raccourcissent la cuisson et allègent la facture d’énergie."
+    },
+    "tools": {
+      "name": "Outils",
+      "description": "Des outils électriques pour le montage, les réparations et les travaux."
+    },
+    "home": {
+      "name": "Maison",
+      "description": "De gros appareils ménagers conçus pour durer des années."
+    },
+    "cleaning": {
+      "name": "Nettoyage",
+      "description": "Des aspirateurs et robots qui font gagner du temps et de l’énergie."
+    },
+    "garden": {
+      "name": "Jardin",
+      "description": "Tondeuses, coupe-bordures, barbecues et outils de jardin."
+    },
+    "home-saving": {
+      "name": "Maison & économies",
+      "description": "Appareils économes, maison connectée et factures réduites."
+    },
+    "kids-family": {
+      "name": "Enfants & famille",
+      "description": "Poussettes, sièges auto, jouets et sécurité."
+    }
+  },
+  "card": {
+    "editorial": "Note de la rédaction",
+    "users": "Avis",
+    "noReviews": "Aucun avis",
+    "checkPrice": "Voir le prix",
+    "seeReviews": "Voir les avis",
+    "addReview": "Ajouter un avis",
+    "shop": "Magasin",
+    "count": "{count, plural, one {# avis} other {# avis}}"
+  },
+  "productPage": {
+    "back": "Retour au classement",
+    "description": "Description",
+    "pros": "Points forts",
+    "cons": "Points faibles",
+    "specs": "Caractéristiques",
+    "priceNote": "Prix indicatif, vérifiez le prix actuel en magasin.",
+    "rankScore": "Score du classement",
+    "monthlyCostTitle": "Coût mensuel d’utilisation estimé",
+    "monthlyCostNote": "Fourchette indicative pour un usage courant au Royaume-Uni. Il s’agit d’une estimation par catégorie, pas d’une mesure de ce modèle précis ; le tarif, l’usage et les consommables font varier le coût."
+  },
+  "reviews": {
+    "title": "Avis des utilisateurs",
+    "count": "{count, plural, one {# avis} other {# avis}}",
+    "none": "Aucun avis pour le moment. Soyez le premier !",
+    "originalLanguage": "Les avis sont affichés dans la langue dans laquelle ils ont été écrits.",
+    "add": "Ajouter un avis",
+    "name": "Prénom",
+    "rating": "Note",
+    "text": "Votre avis",
+    "moderationHint": "Les avis sont vérifiés automatiquement : pas de grossièretés, d’insultes, de liens ni de spam.",
+    "submit": "Envoyer l’avis",
+    "sending": "Envoi…",
+    "thanks": "Merci ! Votre avis a été ajouté.",
+    "moderationRejected": "L’avis n’a pas passé la modération. Retirez les grossièretés, liens ou textes incohérents et réessayez.",
+    "invalid": "Vérifiez le formulaire : prénom, note de 1 à 5 et avis (10 caractères minimum).",
+    "error": "Impossible d’enregistrer votre avis. Réessayez plus tard."
+  },
+  "specLabels": {
+    "capacity": "Capacité",
+    "power": "Puissance",
+    "temperature": "Température",
+    "voltage": "Tension",
+    "torque": "Couple",
+    "battery": "Batteries",
+    "runtime": "Autonomie",
+    "suction": "Puissance d’aspiration",
+    "weight": "Poids",
+    "spin": "Vitesse d’essorage",
+    "energyClass": "Classe énergétique",
+    "pressure": "Pression",
+    "tank": "Réservoir d’eau",
+    "noise": "Niveau sonore"
+  },
+  "product": {
+    "air-fryer": {
+      "name": "Friteuse à air chaud 5,5 L",
+      "description": "Une friteuse à air chaud spacieuse qui remplace le four au quotidien et consomme moins d’électricité.",
+      "pros": {
+        "1": "Consomme nettement moins d’énergie qu’un four",
+        "2": "Chauffe vite et cuit uniformément",
+        "3": "Panier lavable au lave-vaisselle"
+      },
+      "cons": {
+        "1": "Prend beaucoup de place sur le plan de travail",
+        "2": "Ventilateur bruyant à haute température"
+      }
+    },
+    "cordless-drill": {
+      "name": "Perceuse-visseuse 18 V",
+      "description": "Une perceuse-visseuse sans fil polyvalente pour le montage de meubles et les travaux à la maison.",
+      "pros": {
+        "1": "Deux batteries fournies",
+        "2": "Très bonne puissance pour le prix",
+        "3": "Corps confortable et bien équilibré"
+      },
+      "cons": {
+        "1": "Chargeur assez lent",
+        "2": "Mandrin en plastique"
+      }
+    },
+    "cordless-vacuum": {
+      "name": "Aspirateur sans fil",
+      "description": "Un aspirateur balai léger et puissant qui remplace un modèle classique à la maison et dans la voiture.",
+      "pros": {
+        "1": "Jusqu’à 60 minutes d’autonomie par charge",
+        "2": "Léger et maniable",
+        "3": "Excellent sur les poils d’animaux"
+      },
+      "cons": {
+        "1": "Petit réservoir à poussière",
+        "2": "Batterie de rechange chère"
+      }
+    },
+    "washing-machine": {
+      "name": "Lave-linge 8 kg",
+      "description": "Un lave-linge frontal avec grand tambour, bonne classe énergétique et fonctionnement silencieux.",
+      "pros": {
+        "1": "Faible consommation d’eau et d’électricité",
+        "2": "Silencieux à l’essorage",
+        "3": "Programme rapide de 30 minutes"
+      },
+      "cons": {
+        "1": "Livraison et installation payantes",
+        "2": "Câble d’alimentation court"
+      }
+    },
+    "espresso-machine": {
+      "name": "Machine à expresso",
+      "description": "Une machine à expresso 15 bars avec buse vapeur pour un vrai café à la maison.",
+      "pros": {
+        "1": "Chauffe rapidement",
+        "2": "Mousse de lait dense et tenace",
+        "3": "Grand réservoir d’eau"
+      },
+      "cons": {
+        "1": "Détartrage régulier nécessaire",
+        "2": "Mouture et tassage demandent de la pratique"
+      }
+    },
+    "robot-vacuum": {
+      "name": "Robot aspirateur",
+      "description": "Un robot avec cartographie des pièces et fonction lavage qui entretient vos sols sans vous.",
+      "pros": {
+        "1": "Cartographie intelligente et zones interdites",
+        "2": "Pilotage par application",
+        "3": "Aspire et lave en un seul passage"
+      },
+      "cons": {
+        "1": "Peine sur les tapis foncés",
+        "2": "Bac à vider souvent"
+      }
+    },
+    "ninja-foodi-dual-zone-air-fryer": {
+      "name": "Ninja Foodi Dual Zone Air Fryer",
+      "description": "Ninja Foodi Dual Zone Air Fryer est destiné aux tâches courantes en cuisine. Il peut être intéressant si vous cuisinez souvent et utilisez réellement ses fonctions plutôt que d’acheter plusieurs appareils. Le point à surveiller : comparez capacité, dimensions, consommation électrique et prix des accessoires ; le nombre de programmes ne garantit pas le confort.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "philips-dual-basket-air-fryer": {
+      "name": "Philips Dual Basket Air Fryer",
+      "description": "Philips Dual Basket Air Fryer est destiné aux tâches courantes en cuisine. Il peut être intéressant si vous cuisinez souvent et utilisez réellement ses fonctions plutôt que d’acheter plusieurs appareils. Le point à surveiller : comparez capacité, dimensions, consommation électrique et prix des accessoires ; le nombre de programmes ne garantit pas le confort.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "cosori-turboblaze-air-fryer": {
+      "name": "Cosori TurboBlaze Air Fryer",
+      "description": "Cosori TurboBlaze Air Fryer est destiné aux tâches courantes en cuisine. Il peut être intéressant si vous cuisinez souvent et utilisez réellement ses fonctions plutôt que d’acheter plusieurs appareils. Le point à surveiller : comparez capacité, dimensions, consommation électrique et prix des accessoires ; le nombre de programmes ne garantit pas le confort.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "instant-vortex-plus-air-fryer": {
+      "name": "Instant Vortex Plus Air Fryer",
+      "description": "Instant Vortex Plus Air Fryer est destiné aux tâches courantes en cuisine. Il peut être intéressant si vous cuisinez souvent et utilisez réellement ses fonctions plutôt que d’acheter plusieurs appareils. Le point à surveiller : comparez capacité, dimensions, consommation électrique et prix des accessoires ; le nombre de programmes ne garantit pas le confort.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "tefal-easy-fry-air-fryer": {
+      "name": "Tefal Easy Fry Air Fryer",
+      "description": "Tefal Easy Fry Air Fryer est destiné aux tâches courantes en cuisine. Il peut être intéressant si vous cuisinez souvent et utilisez réellement ses fonctions plutôt que d’acheter plusieurs appareils. Le point à surveiller : comparez capacité, dimensions, consommation électrique et prix des accessoires ; le nombre de programmes ne garantit pas le confort.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "ninja-foodi-multi-cooker": {
+      "name": "Ninja Foodi Multi-Cooker",
+      "description": "Ninja Foodi Multi-Cooker est destiné aux tâches courantes en cuisine. Il peut être intéressant si vous cuisinez souvent et utilisez réellement ses fonctions plutôt que d’acheter plusieurs appareils. Le point à surveiller : comparez capacité, dimensions, consommation électrique et prix des accessoires ; le nombre de programmes ne garantit pas le confort.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "instant-pot-duo-multi-cooker": {
+      "name": "Instant Pot Duo Multi-Cooker",
+      "description": "Instant Pot Duo Multi-Cooker est destiné aux tâches courantes en cuisine. Il peut être intéressant si vous cuisinez souvent et utilisez réellement ses fonctions plutôt que d’acheter plusieurs appareils. Le point à surveiller : comparez capacité, dimensions, consommation électrique et prix des accessoires ; le nombre de programmes ne garantit pas le confort.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "kenwood-kmix-stand-mixer": {
+      "name": "Kenwood kMix Stand Mixer",
+      "description": "Kenwood kMix Stand Mixer est destiné aux tâches courantes en cuisine. Il peut être intéressant si vous cuisinez souvent et utilisez réellement ses fonctions plutôt que d’acheter plusieurs appareils. Le point à surveiller : comparez capacité, dimensions, consommation électrique et prix des accessoires ; le nombre de programmes ne garantit pas le confort.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "bosch-mum-series-food-processor": {
+      "name": "Bosch MUM Series Food Processor",
+      "description": "Bosch MUM Series Food Processor est destiné aux tâches courantes en cuisine. Il peut être intéressant si vous cuisinez souvent et utilisez réellement ses fonctions plutôt que d’acheter plusieurs appareils. Le point à surveiller : comparez capacité, dimensions, consommation électrique et prix des accessoires ; le nombre de programmes ne garantit pas le confort.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "de-longhi-dedica-espresso-machine": {
+      "name": "De’Longhi Dedica Espresso Machine",
+      "description": "De’Longhi Dedica Espresso Machine est destiné aux tâches courantes en cuisine. Il peut être intéressant si vous cuisinez souvent et utilisez réellement ses fonctions plutôt que d’acheter plusieurs appareils. Le point à surveiller : comparez capacité, dimensions, consommation électrique et prix des accessoires ; le nombre de programmes ne garantit pas le confort.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "shark-stratos-cordless-vacuum": {
+      "name": "Shark Stratos Cordless Vacuum",
+      "description": "Shark Stratos Cordless Vacuum vise à simplifier l’entretien régulier du logement. Il sera surtout utile si son format convient à vos sols, tapis et éventuels poils d’animaux. Le point à surveiller : vérifiez le prix des filtres, sacs ou brosses, ainsi que celui d’une batterie de remplacement.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "dyson-v8-cordless-vacuum": {
+      "name": "Dyson V8 Cordless Vacuum",
+      "description": "Dyson V8 Cordless Vacuum vise à simplifier l’entretien régulier du logement. Il sera surtout utile si son format convient à vos sols, tapis et éventuels poils d’animaux. Le point à surveiller : vérifiez le prix des filtres, sacs ou brosses, ainsi que celui d’une batterie de remplacement.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "dyson-v15-detect-vacuum": {
+      "name": "Dyson V15 Detect Vacuum",
+      "description": "Dyson V15 Detect Vacuum vise à simplifier l’entretien régulier du logement. Il sera surtout utile si son format convient à vos sols, tapis et éventuels poils d’animaux. Le point à surveiller : vérifiez le prix des filtres, sacs ou brosses, ainsi que celui d’une batterie de remplacement.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "henry-hvr160-vacuum-cleaner": {
+      "name": "Henry HVR160 Vacuum Cleaner",
+      "description": "Henry HVR160 Vacuum Cleaner vise à simplifier l’entretien régulier du logement. Il sera surtout utile si son format convient à vos sols, tapis et éventuels poils d’animaux. Le point à surveiller : vérifiez le prix des filtres, sacs ou brosses, ainsi que celui d’une batterie de remplacement.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "shark-detect-pro-cordless-vacuum": {
+      "name": "Shark Detect Pro Cordless Vacuum",
+      "description": "Shark Detect Pro Cordless Vacuum vise à simplifier l’entretien régulier du logement. Il sera surtout utile si son format convient à vos sols, tapis et éventuels poils d’animaux. Le point à surveiller : vérifiez le prix des filtres, sacs ou brosses, ainsi que celui d’une batterie de remplacement.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "eufy-x10-pro-omni-robot-vacuum": {
+      "name": "Eufy X10 Pro Omni Robot Vacuum",
+      "description": "Eufy X10 Pro Omni Robot Vacuum vise à simplifier l’entretien régulier du logement. Il sera surtout utile si son format convient à vos sols, tapis et éventuels poils d’animaux. Le point à surveiller : vérifiez le prix des filtres, sacs ou brosses, ainsi que celui d’une batterie de remplacement.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "roborock-qrevo-robot-vacuum": {
+      "name": "Roborock Qrevo Robot Vacuum",
+      "description": "Roborock Qrevo Robot Vacuum vise à simplifier l’entretien régulier du logement. Il sera surtout utile si son format convient à vos sols, tapis et éventuels poils d’animaux. Le point à surveiller : vérifiez le prix des filtres, sacs ou brosses, ainsi que celui d’une batterie de remplacement.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "eufy-clean-x8-pro-robot-vacuum": {
+      "name": "Eufy Clean X8 Pro Robot Vacuum",
+      "description": "Eufy Clean X8 Pro Robot Vacuum vise à simplifier l’entretien régulier du logement. Il sera surtout utile si son format convient à vos sols, tapis et éventuels poils d’animaux. Le point à surveiller : vérifiez le prix des filtres, sacs ou brosses, ainsi que celui d’une batterie de remplacement.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "vax-spotwash-spot-cleaner": {
+      "name": "Vax SpotWash Spot Cleaner",
+      "description": "Vax SpotWash Spot Cleaner vise à simplifier l’entretien régulier du logement. Il sera surtout utile si son format convient à vos sols, tapis et éventuels poils d’animaux. Le point à surveiller : vérifiez le prix des filtres, sacs ou brosses, ainsi que celui d’une batterie de remplacement.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "kärcher-wd-3-wet-and-dry-vacuum": {
+      "name": "Kärcher WD 3 Wet and Dry Vacuum",
+      "description": "Kärcher WD 3 Wet and Dry Vacuum vise à simplifier l’entretien régulier du logement. Il sera surtout utile si son format convient à vos sols, tapis et éventuels poils d’animaux. Le point à surveiller : vérifiez le prix des filtres, sacs ou brosses, ainsi que celui d’une batterie de remplacement.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "bosch-professional-18v-drill-driver": {
+      "name": "Bosch Professional 18V Drill Driver",
+      "description": "Bosch Professional 18V Drill Driver est une option pour l’atelier domestique et les petits travaux. Son intérêt dépend de la fréquence d’utilisation et de sa compatibilité avec votre plateforme de batteries. Le point à surveiller : comparez la version nue et le kit, la batterie, le chargeur, le couple, la garantie et les pièces détachées.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "dewalt-18v-xr-combi-drill": {
+      "name": "DeWalt 18V XR Combi Drill",
+      "description": "DeWalt 18V XR Combi Drill est une option pour l’atelier domestique et les petits travaux. Son intérêt dépend de la fréquence d’utilisation et de sa compatibilité avec votre plateforme de batteries. Le point à surveiller : comparez la version nue et le kit, la batterie, le chargeur, le couple, la garantie et les pièces détachées.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "makita-dhp484-combi-drill": {
+      "name": "Makita DHP484 Combi Drill",
+      "description": "Makita DHP484 Combi Drill est une option pour l’atelier domestique et les petits travaux. Son intérêt dépend de la fréquence d’utilisation et de sa compatibilité avec votre plateforme de batteries. Le point à surveiller : comparez la version nue et le kit, la batterie, le chargeur, le couple, la garantie et les pièces détachées.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "milwaukee-m18-drill-driver": {
+      "name": "Milwaukee M18 Drill Driver",
+      "description": "Milwaukee M18 Drill Driver est une option pour l’atelier domestique et les petits travaux. Son intérêt dépend de la fréquence d’utilisation et de sa compatibilité avec votre plateforme de batteries. Le point à surveiller : comparez la version nue et le kit, la batterie, le chargeur, le couple, la garantie et les pièces détachées.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "ryobi-one-drill-driver": {
+      "name": "Ryobi ONE+ Drill Driver",
+      "description": "Ryobi ONE+ Drill Driver est une option pour l’atelier domestique et les petits travaux. Son intérêt dépend de la fréquence d’utilisation et de sa compatibilité avec votre plateforme de batteries. Le point à surveiller : comparez la version nue et le kit, la batterie, le chargeur, le couple, la garantie et les pièces détachées.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "einhell-power-x-change-drill": {
+      "name": "Einhell Power X-Change Drill",
+      "description": "Einhell Power X-Change Drill est une option pour l’atelier domestique et les petits travaux. Son intérêt dépend de la fréquence d’utilisation et de sa compatibilité avec votre plateforme de batteries. Le point à surveiller : comparez la version nue et le kit, la batterie, le chargeur, le couple, la garantie et les pièces détachées.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "bosch-universalimpact-18v": {
+      "name": "Bosch UniversalImpact 18V",
+      "description": "Bosch UniversalImpact 18V est une option pour l’atelier domestique et les petits travaux. Son intérêt dépend de la fréquence d’utilisation et de sa compatibilité avec votre plateforme de batteries. Le point à surveiller : comparez la version nue et le kit, la batterie, le chargeur, le couple, la garantie et les pièces détachées.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "worx-wx354-brushless-drill": {
+      "name": "Worx WX354 Brushless Drill",
+      "description": "Worx WX354 Brushless Drill est une option pour l’atelier domestique et les petits travaux. Son intérêt dépend de la fréquence d’utilisation et de sa compatibilité avec votre plateforme de batteries. Le point à surveiller : comparez la version nue et le kit, la batterie, le chargeur, le couple, la garantie et les pièces détachées.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "stanley-fatmax-tool-set": {
+      "name": "Stanley FatMax Tool Set",
+      "description": "Stanley FatMax Tool Set est une option pour l’atelier domestique et les petits travaux. Son intérêt dépend de la fréquence d’utilisation et de sa compatibilité avec votre plateforme de batteries. Le point à surveiller : comparez la version nue et le kit, la batterie, le chargeur, le couple, la garantie et les pièces détachées.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "dewalt-18v-impact-driver": {
+      "name": "DeWalt 18V Impact Driver",
+      "description": "DeWalt 18V Impact Driver est une option pour l’atelier domestique et les petits travaux. Son intérêt dépend de la fréquence d’utilisation et de sa compatibilité avec votre plateforme de batteries. Le point à surveiller : comparez la version nue et le kit, la batterie, le chargeur, le couple, la garantie et les pièces détachées.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "bosch-universalgrasscut-18v-trimmer": {
+      "name": "Bosch UniversalGrassCut 18V Trimmer",
+      "description": "Bosch UniversalGrassCut 18V Trimmer peut aider pour les travaux saisonniers autour de la maison. Choisissez-le selon la taille du jardin et les tâches réellement nécessaires. Le point à surveiller : tenez compte de la saisonnalité, des batteries ou du carburant, du rangement et des pièces d’usure.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "flymo-easistore-340r-lawn-mower": {
+      "name": "Flymo EasiStore 340R Lawn Mower",
+      "description": "Flymo EasiStore 340R Lawn Mower peut aider pour les travaux saisonniers autour de la maison. Choisissez-le selon la taille du jardin et les tâches réellement nécessaires. Le point à surveiller : tenez compte de la saisonnalité, des batteries ou du carburant, du rangement et des pièces d’usure.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "einhell-ge-cm-18-33-li-mower": {
+      "name": "Einhell GE-CM 18/33 Li Mower",
+      "description": "Einhell GE-CM 18/33 Li Mower peut aider pour les travaux saisonniers autour de la maison. Choisissez-le selon la taille du jardin et les tâches réellement nécessaires. Le point à surveiller : tenez compte de la saisonnalité, des batteries ou du carburant, du rangement et des pièces d’usure.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "worx-landroid-robotic-mower": {
+      "name": "Worx Landroid Robotic Mower",
+      "description": "Worx Landroid Robotic Mower peut aider pour les travaux saisonniers autour de la maison. Choisissez-le selon la taille du jardin et les tâches réellement nécessaires. Le point à surveiller : tenez compte de la saisonnalité, des batteries ou du carburant, du rangement et des pièces d’usure.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "bosch-advancedhedgecut-36v-hedge-trimmer": {
+      "name": "Bosch AdvancedHedgeCut 36V Hedge Trimmer",
+      "description": "Bosch AdvancedHedgeCut 36V Hedge Trimmer peut aider pour les travaux saisonniers autour de la maison. Choisissez-le selon la taille du jardin et les tâches réellement nécessaires. Le point à surveiller : tenez compte de la saisonnalité, des batteries ou du carburant, du rangement et des pièces d’usure.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "makita-dux60-garden-multi-tool": {
+      "name": "Makita DUX60 Garden Multi Tool",
+      "description": "Makita DUX60 Garden Multi Tool peut aider pour les travaux saisonniers autour de la maison. Choisissez-le selon la taille du jardin et les tâches réellement nécessaires. Le point à surveiller : tenez compte de la saisonnalité, des batteries ou du carburant, du rangement et des pièces d’usure.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "kärcher-k4-power-control-pressure-washer": {
+      "name": "Kärcher K4 Power Control Pressure Washer",
+      "description": "Kärcher K4 Power Control Pressure Washer peut aider pour les travaux saisonniers autour de la maison. Choisissez-le selon la taille du jardin et les tâches réellement nécessaires. Le point à surveiller : tenez compte de la saisonnalité, des batteries ou du carburant, du rangement et des pièces d’usure.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "bosch-easyaquatak-120-pressure-washer": {
+      "name": "Bosch EasyAquatak 120 Pressure Washer",
+      "description": "Bosch EasyAquatak 120 Pressure Washer peut aider pour les travaux saisonniers autour de la maison. Choisissez-le selon la taille du jardin et les tâches réellement nécessaires. Le point à surveiller : tenez compte de la saisonnalité, des batteries ou du carburant, du rangement et des pièces d’usure.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "gardena-comfort-highflex-hose": {
+      "name": "Gardena Comfort HighFLEX Hose",
+      "description": "Gardena Comfort HighFLEX Hose peut aider pour les travaux saisonniers autour de la maison. Choisissez-le selon la taille du jardin et les tâches réellement nécessaires. Le point à surveiller : tenez compte de la saisonnalité, des batteries ou du carburant, du rangement et des pièces d’usure.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "greenworks-40v-leaf-blower": {
+      "name": "Greenworks 40V Leaf Blower",
+      "description": "Greenworks 40V Leaf Blower peut aider pour les travaux saisonniers autour de la maison. Choisissez-le selon la taille du jardin et les tâches réellement nécessaires. Le point à surveiller : tenez compte de la saisonnalité, des batteries ou du carburant, du rangement et des pièces d’usure.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "tado-smart-thermostat-x": {
+      "name": "tado° Smart Thermostat X",
+      "description": "tado° Smart Thermostat X est pertinent s’il répond à un besoin concret du foyer et aide à maîtriser l’énergie ou les dépenses courantes. Le point à surveiller : vérifiez la consommation dans vos conditions d’usage, les frais d’installation et la compatibilité ; une étiquette énergétique ne garantit pas des économies dans tous les foyers.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "hive-thermostat-mini": {
+      "name": "Hive Thermostat Mini",
+      "description": "Hive Thermostat Mini est pertinent s’il répond à un besoin concret du foyer et aide à maîtriser l’énergie ou les dépenses courantes. Le point à surveiller : vérifiez la consommation dans vos conditions d’usage, les frais d’installation et la compatibilité ; une étiquette énergétique ne garantit pas des économies dans tous les foyers.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "google-nest-learning-thermostat": {
+      "name": "Google Nest Learning Thermostat",
+      "description": "Google Nest Learning Thermostat est pertinent s’il répond à un besoin concret du foyer et aide à maîtriser l’énergie ou les dépenses courantes. Le point à surveiller : vérifiez la consommation dans vos conditions d’usage, les frais d’installation et la compatibilité ; une étiquette énergétique ne garantit pas des économies dans tous les foyers.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "tp-link-tapo-smart-plug": {
+      "name": "TP-Link Tapo Smart Plug",
+      "description": "TP-Link Tapo Smart Plug est pertinent s’il répond à un besoin concret du foyer et aide à maîtriser l’énergie ou les dépenses courantes. Le point à surveiller : vérifiez la consommation dans vos conditions d’usage, les frais d’installation et la compatibilité ; une étiquette énergétique ne garantit pas des économies dans tous les foyers.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "philips-hue-white-led-bulb": {
+      "name": "Philips Hue White LED Bulb",
+      "description": "Philips Hue White LED Bulb est pertinent s’il répond à un besoin concret du foyer et aide à maîtriser l’énergie ou les dépenses courantes. Le point à surveiller : vérifiez la consommation dans vos conditions d’usage, les frais d’installation et la compatibilité ; une étiquette énergétique ne garantit pas des économies dans tous les foyers.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "ikea-trådfri-led-bulb": {
+      "name": "IKEA TRÅDFRI LED Bulb",
+      "description": "IKEA TRÅDFRI LED Bulb est pertinent s’il répond à un besoin concret du foyer et aide à maîtriser l’énergie ou les dépenses courantes. Le point à surveiller : vérifiez la consommation dans vos conditions d’usage, les frais d’installation et la compatibilité ; une étiquette énergétique ne garantit pas des économies dans tous les foyers.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "samsung-ecobubble-washing-machine": {
+      "name": "Samsung EcoBubble Washing Machine",
+      "description": "Samsung EcoBubble Washing Machine est pertinent s’il répond à un besoin concret du foyer et aide à maîtriser l’énergie ou les dépenses courantes. Le point à surveiller : vérifiez la consommation dans vos conditions d’usage, les frais d’installation et la compatibilité ; une étiquette énergétique ne garantit pas des économies dans tous les foyers.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "bosch-series-6-washing-machine": {
+      "name": "Bosch Series 6 Washing Machine",
+      "description": "Bosch Series 6 Washing Machine est pertinent s’il répond à un besoin concret du foyer et aide à maîtriser l’énergie ou les dépenses courantes. Le point à surveiller : vérifiez la consommation dans vos conditions d’usage, les frais d’installation et la compatibilité ; une étiquette énergétique ne garantit pas des économies dans tous les foyers.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "hotpoint-activecare-washer-dryer": {
+      "name": "Hotpoint ActiveCare Washer Dryer",
+      "description": "Hotpoint ActiveCare Washer Dryer est pertinent s’il répond à un besoin concret du foyer et aide à maîtriser l’énergie ou les dépenses courantes. Le point à surveiller : vérifiez la consommation dans vos conditions d’usage, les frais d’installation et la compatibilité ; une étiquette énergétique ne garantit pas des économies dans tous les foyers.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "meacodry-arete-one-dehumidifier": {
+      "name": "MeacoDry Arete One Dehumidifier",
+      "description": "MeacoDry Arete One Dehumidifier est pertinent s’il répond à un besoin concret du foyer et aide à maîtriser l’énergie ou les dépenses courantes. Le point à surveiller : vérifiez la consommation dans vos conditions d’usage, les frais d’installation et la compatibilité ; une étiquette énergétique ne garantit pas des économies dans tous les foyers.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "joie-i-spin-360-car-seat": {
+      "name": "Joie i-Spin 360 Car Seat",
+      "description": "Joie i-Spin 360 Car Seat s’adresse aux familles qui recherchent praticité et sécurité au quotidien. Le choix dépend de l’âge, de la taille et du poids de l’enfant ainsi que de l’usage prévu. Le point à surveiller : vérifiez les normes de sécurité actuelles, l’ajustement et la disponibilité des pièces et accessoires.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "maxi-cosi-pebble-360-pro-car-seat": {
+      "name": "Maxi-Cosi Pebble 360 Pro Car Seat",
+      "description": "Maxi-Cosi Pebble 360 Pro Car Seat s’adresse aux familles qui recherchent praticité et sécurité au quotidien. Le choix dépend de l’âge, de la taille et du poids de l’enfant ainsi que de l’usage prévu. Le point à surveiller : vérifiez les normes de sécurité actuelles, l’ajustement et la disponibilité des pièces et accessoires.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "cybex-solution-g-i-fix-booster-seat": {
+      "name": "Cybex Solution G i-Fix Booster Seat",
+      "description": "Cybex Solution G i-Fix Booster Seat s’adresse aux familles qui recherchent praticité et sécurité au quotidien. Le choix dépend de l’âge, de la taille et du poids de l’enfant ainsi que de l’usage prévu. Le point à surveiller : vérifiez les normes de sécurité actuelles, l’ajustement et la disponibilité des pièces et accessoires.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "joie-mimzy-recline-highchair": {
+      "name": "Joie Mimzy Recline Highchair",
+      "description": "Joie Mimzy Recline Highchair s’adresse aux familles qui recherchent praticité et sécurité au quotidien. Le choix dépend de l’âge, de la taille et du poids de l’enfant ainsi que de l’usage prévu. Le point à surveiller : vérifiez les normes de sécurité actuelles, l’ajustement et la disponibilité des pièces et accessoires.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "stokke-tripp-trapp-highchair": {
+      "name": "Stokke Tripp Trapp Highchair",
+      "description": "Stokke Tripp Trapp Highchair s’adresse aux familles qui recherchent praticité et sécurité au quotidien. Le choix dépend de l’âge, de la taille et du poids de l’enfant ainsi que de l’usage prévu. Le point à surveiller : vérifiez les normes de sécurité actuelles, l’ajustement et la disponibilité des pièces et accessoires.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "tommee-tippee-video-baby-monitor": {
+      "name": "Tommee Tippee Video Baby Monitor",
+      "description": "Tommee Tippee Video Baby Monitor s’adresse aux familles qui recherchent praticité et sécurité au quotidien. Le choix dépend de l’âge, de la taille et du poids de l’enfant ainsi que de l’usage prévu. Le point à surveiller : vérifiez les normes de sécurité actuelles, l’ajustement et la disponibilité des pièces et accessoires.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "vtech-vm5254-baby-monitor": {
+      "name": "VTech VM5254 Baby Monitor",
+      "description": "VTech VM5254 Baby Monitor s’adresse aux familles qui recherchent praticité et sécurité au quotidien. Le choix dépend de l’âge, de la taille et du poids de l’enfant ainsi que de l’usage prévu. Le point à surveiller : vérifiez les normes de sécurité actuelles, l’ajustement et la disponibilité des pièces et accessoires.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "babybjörn-bouncer-bliss": {
+      "name": "BabyBjörn Bouncer Bliss",
+      "description": "BabyBjörn Bouncer Bliss s’adresse aux familles qui recherchent praticité et sécurité au quotidien. Le choix dépend de l’âge, de la taille et du poids de l’enfant ainsi que de l’usage prévu. Le point à surveiller : vérifiez les normes de sécurité actuelles, l’ajustement et la disponibilité des pièces et accessoires.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "nuna-trvl-compact-stroller": {
+      "name": "Nuna TRVL Compact Stroller",
+      "description": "Nuna TRVL Compact Stroller s’adresse aux familles qui recherchent praticité et sécurité au quotidien. Le choix dépend de l’âge, de la taille et du poids de l’enfant ainsi que de l’usage prévu. Le point à surveiller : vérifiez les normes de sécurité actuelles, l’ajustement et la disponibilité des pièces et accessoires.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    },
+    "chicco-next2me-bedside-crib": {
+      "name": "Chicco Next2Me Bedside Crib",
+      "description": "Chicco Next2Me Bedside Crib s’adresse aux familles qui recherchent praticité et sécurité au quotidien. Le choix dépend de l’âge, de la taille et du poids de l’enfant ainsi que de l’usage prévu. Le point à surveiller : vérifiez les normes de sécurité actuelles, l’ajustement et la disponibilité des pièces et accessoires.",
+      "pros": {
+        "1": "Fonctions utiles pour les tâches courantes",
+        "2": "Accessoires largement disponibles",
+        "3": "Peut répondre à différents besoins"
+      },
+      "cons": {
+        "1": "Les caractéristiques varient selon la version",
+        "2": "Vérifiez les coûts d’entretien et de pièces avant achat"
+      }
+    }
+  },
+  "oNas": {
+    "headline": "Nous vous aidons au Royaume-Uni et en Europe à acheter malin, sans payer trop cher - grâce à votre contribution et aux avis des utilisateurs.",
+    "body": "Nous sommes MEZ WORKS, une petite équipe indépendante installée au Royaume-Uni qui achète elle-même ses équipements pour la maison. Nous en avions assez des classements en ligne qui ressemblaient surtout à de la publicité. Nous avons donc créé le nôtre. Nous consultons les classements du Royaume-Uni et d’Europe, lisons des centaines d’avis de vrais utilisateurs et calculons le coût d’utilisation : pas seulement le prix d’achat, mais aussi les filtres, l’électricité et les pièces de rechange. Nous sélectionnons un Top 10 dans chaque catégorie. Les lecteurs peuvent proposer un 11e produit, absent du Top 10 mais qui mérite selon eux d’y figurer. Vous votez et la meilleure proposition peut rejoindre le classement. Les entreprises ne peuvent pas payer pour obtenir une place. Si vous cliquez sur un lien vers une boutique et effectuez un achat, le commerçant peut nous verser une petite commission. Le prix reste inchangé pour vous. Ce site s’adresse aux personnes vivant au Royaume-Uni et en Europe qui souhaitent acheter une fois, mais acheter bien."
+  }
+}
